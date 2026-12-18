@@ -8,1349 +8,304 @@
 <meta property="og:title" content="Nayoung Kim — Portfolio 2026">
 <meta property="og:description" content="Brand, Service &amp; UX Designer — M.Des in Service Design (Ewha Womans University). Based in South Korea, open to remote worldwide.">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%230c0c0c'/%3E%3Ctext x='50' y='68' font-family='Georgia,serif' font-style='italic' font-size='58' text-anchor='middle' fill='%23f2f1ec'%3ENK%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23ffffff'/%3E%3Crect x='14' y='14' width='72' height='72' fill='none' stroke='%23141414' stroke-width='3'/%3E%3Ctext x='50' y='64' font-family='Helvetica,Arial,sans-serif' font-weight='600' font-size='36' letter-spacing='-1' text-anchor='middle' fill='%23141414'%3ENK%3C/text%3E%3C/svg%3E">
 <style>
-/* ============================================================
-   FONTS
-   ============================================================ */
 @font-face{font-family:'Inter Tight';font-style:normal;font-weight:400;font-display:swap;src:url('./assets/fonts/inter-tight-400-normal.woff2') format('woff2');}
 @font-face{font-family:'Inter Tight';font-style:normal;font-weight:500;font-display:swap;src:url('./assets/fonts/inter-tight-500-normal.woff2') format('woff2');}
 @font-face{font-family:'Inter Tight';font-style:normal;font-weight:600;font-display:swap;src:url('./assets/fonts/inter-tight-600-normal.woff2') format('woff2');}
 @font-face{font-family:'Inter Tight';font-style:normal;font-weight:700;font-display:swap;src:url('./assets/fonts/inter-tight-700-normal.woff2') format('woff2');}
-@font-face{font-family:'Instrument Serif';font-style:normal;font-weight:400;font-display:swap;src:url('./assets/fonts/instrument-serif-400-normal.woff2') format('woff2');}
-@font-face{font-family:'Instrument Serif';font-style:italic;font-weight:400;font-display:swap;src:url('./assets/fonts/instrument-serif-400-italic.woff2') format('woff2');}
-@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;font-display:swap;src:url('./assets/fonts/jetbrains-mono-400-normal.woff2') format('woff2');}
-@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:500;font-display:swap;src:url('./assets/fonts/jetbrains-mono-500-normal.woff2') format('woff2');}
 
-/* ============================================================
-   TOKENS
-   ============================================================ */
 :root{
-  --paper:#f2f1ec;
-  --paper-2:#e9e8e2;
-  --ink:#0c0c0c;
-  --ink-2:#1c1c1c;
-  --muted:#75746d;
-  --line:rgba(12,12,12,.16);
-  --line-strong:rgba(12,12,12,.55);
-  --dark:#0b0b0b;
-  --light:#f2f1ec;
-  --line-d:rgba(242,241,236,.18);
-  --muted-d:#9a9991;
-  --pad:clamp(20px,4.4vw,68px);
-  --max:1500px;
+  --bg:#ffffff;
+  --side:#f7f7f5;
+  --ink:#141414;
+  --body:#4a4a48;
+  --muted:#8b8b87;
+  --faint:#b6b6b2;
+  --line:#eaeae7;
+  --line-2:#f1f1ee;
+  --side-w:280px;
   --sans:'Inter Tight','Helvetica Neue',Helvetica,Arial,sans-serif;
-  --serif:'Instrument Serif',Georgia,'Times New Roman',serif;
-  --mono:'JetBrains Mono','Courier New',monospace;
 }
 *,*::before,*::after{box-sizing:border-box;}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-weight:400;font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden;}
-img{max-width:100%;display:block;}
+html{scroll-behavior:smooth;scroll-padding-top:28px;-webkit-text-size-adjust:100%;}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-weight:400;font-size:14px;line-height:1.68;letter-spacing:-.005em;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden;}
+img{display:block;max-width:100%;height:auto;}
 a{color:inherit;text-decoration:none;}
 button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;}
-::selection{background:var(--ink);color:var(--paper);}
-:focus-visible{outline:2px solid var(--ink);outline-offset:3px;}
+::selection{background:var(--ink);color:#fff;}
+:focus-visible{outline:1.5px solid var(--ink);outline-offset:3px;}
+p{margin:0;}
 
-.wrap{max-width:var(--max);margin:0 auto;padding-left:var(--pad);padding-right:var(--pad);}
-.mono{font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;line-height:1.5;}
-.serif{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.01em;}
+/* ============ SHELL ============ */
+.shell{display:grid;grid-template-columns:var(--side-w) minmax(0,1fr);min-height:100vh;}
+main{min-width:0;}
+.wrap{max-width:1120px;margin:0 auto;padding:0 clamp(28px,4.2vw,64px) 96px;}
 
-/* ============================================================
-   HEADER
-   ============================================================ */
-.site-header{position:fixed;top:0;left:0;right:0;z-index:200;background:rgba(242,241,236,.86);-webkit-backdrop-filter:blur(14px) saturate(120%);backdrop-filter:blur(14px) saturate(120%);border-bottom:1px solid var(--line);transition:background .3s,border-color .3s,color .3s;}
-.site-header .inner{max-width:var(--max);margin:0 auto;height:62px;padding-left:var(--pad);padding-right:var(--pad);display:flex;align-items:center;justify-content:space-between;gap:24px;}
-.brand{display:flex;align-items:baseline;gap:10px;font-family:var(--mono);font-weight:500;font-size:12px;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;}
-.brand .dot{width:8px;height:8px;border-radius:50%;background:var(--ink);display:inline-block;transform:translateY(-1px);}
-.nav{display:flex;align-items:center;gap:clamp(14px,2.2vw,32px);}
-.nav a{font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;padding:6px 0;position:relative;white-space:nowrap;}
-.nav a::after{content:"";position:absolute;left:0;right:100%;bottom:2px;height:1px;background:currentColor;transition:right .28s ease;}
-.nav a:hover::after{right:0;}
-.nav a.nav-cta{border:1px solid var(--ink);border-radius:100px;padding:8px 15px;transition:background .25s,color .25s;}
-.nav a.nav-cta::after{display:none;}
-.nav a.nav-cta:hover{background:var(--ink);color:var(--paper);}
+/* ============ SIDEBAR ============ */
+.side{position:sticky;top:0;align-self:start;height:100vh;height:100svh;display:flex;flex-direction:column;padding:36px 28px 24px;background:var(--side);border-right:1px solid var(--line);overflow-y:auto;z-index:50;}
+.side-top{flex:0 0 auto;}
+.side-name{display:inline-block;font-size:15px;font-weight:600;letter-spacing:.025em;line-height:1.2;}
+.side-role{margin-top:9px;font-size:11.5px;font-weight:500;color:#3d3d3b;letter-spacing:-.002em;}
+.side-intro{margin-top:12px;font-size:10.5px;line-height:1.7;color:var(--muted);max-width:200px;}
+.side-nav{margin-top:40px;flex:0 0 auto;}
+.side-cap{display:flex;justify-content:space-between;align-items:baseline;padding-bottom:10px;border-bottom:1px solid var(--line);font-size:8.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);}
+.side-nav ol{list-style:none;margin:0;padding:0;}
+.side-nav li a{display:flex;align-items:baseline;gap:10px;padding:7px 0;color:var(--muted);transition:color .2s ease;}
+.side-nav .n{flex:0 0 16px;font-size:8.5px;color:var(--faint);font-variant-numeric:tabular-nums;letter-spacing:.02em;transition:color .2s ease;}
+.side-nav .t{font-size:10.5px;font-weight:500;letter-spacing:.035em;line-height:1.4;text-transform:uppercase;}
+.side-nav .t i{font-style:normal;font-weight:400;color:var(--faint);text-transform:none;letter-spacing:0;}
+.side-nav li a:hover{color:var(--ink);}
+.side-nav li a:hover .n{color:var(--ink);}
+.side-nav li a.active{color:var(--ink);}
+.side-nav li a.active .n{color:var(--ink);}
+.side-nav li a.active .t{font-weight:600;}
+.side-sub{display:flex;gap:14px;margin-top:14px;padding-top:13px;border-top:1px solid var(--line);font-size:8.5px;letter-spacing:.1em;text-transform:uppercase;}
+.side-sub a{color:var(--muted);transition:color .2s;}
+.side-sub a:hover,.side-sub a.active{color:var(--ink);}
+.side-bottom{margin-top:auto;padding-top:22px;flex:0 0 auto;}
+.side-pdf{display:inline-block;font-size:10px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;padding-bottom:3px;border-bottom:1px solid var(--ink);}
+.side-links{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:14px;font-size:10px;color:#5c5c59;}
+.side-links a{transition:color .2s;}
+.side-links a:hover{color:var(--ink);}
+.side-loc{margin-top:12px;font-size:9px;letter-spacing:.04em;color:var(--faint);}
 
-/* ============================================================
-   HERO
-   ============================================================ */
-.hero{padding-top:62px;min-height:100svh;display:flex;flex-direction:column;position:relative;}
-.hero-top{display:flex;justify-content:space-between;gap:24px;padding-top:22px;padding-bottom:18px;border-bottom:1px solid var(--line);}
-.hero-main{flex:1;display:flex;flex-direction:column;justify-content:center;padding-top:clamp(22px,3.2vh,44px);padding-bottom:clamp(16px,2.4vh,30px);}
-.hero-kicker{display:flex;align-items:center;gap:14px;color:var(--ink);margin-bottom:clamp(16px,2.4vw,30px);}
-.hero-kicker .rule{flex:1;height:1px;background:var(--line);}
-.hero-kicker .pulse{width:8px;height:8px;border-radius:50%;background:var(--ink);display:inline-block;position:relative;}
-.hero-kicker .pulse::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:1px solid var(--ink);opacity:.35;animation:pulse 2.4s ease-out infinite;}
-@keyframes pulse{0%{transform:scale(.6);opacity:.6}100%{transform:scale(1.9);opacity:0}}
-.hero-name{margin:0;font-weight:700;font-size:clamp(72px,12.6vw,204px);line-height:.8;letter-spacing:-.058em;text-transform:uppercase;white-space:nowrap;}
-.hero-name .line{display:block;}
-.hero-name .line-2{display:flex;align-items:flex-start;justify-content:space-between;gap:20px;}
-.hero-name .mark{font-family:var(--serif);font-style:italic;font-weight:400;text-transform:none;font-size:.22em;letter-spacing:-.01em;line-height:1;padding-top:.28em;}
-.hero-sub{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);gap:clamp(24px,4vw,64px);align-items:end;margin-top:clamp(20px,2.6vw,40px);padding-top:clamp(16px,2vw,26px);border-top:1px solid var(--line-strong);}
-.hero-sub .role{margin:0;font-size:clamp(26px,3.15vw,48px);font-weight:500;line-height:1.07;letter-spacing:-.035em;}
-.hero-sub .role .serif{font-weight:400;}
-.hero-sub .statement{margin:18px 0 0;max-width:560px;color:#33322e;font-size:clamp(15px,1.15vw,18px);line-height:1.55;}
-.hero-facts{display:flex;flex-direction:column;gap:11px;font-size:13.5px;line-height:1.45;}
-.hero-facts .fact{display:grid;grid-template-columns:88px 1fr;gap:14px;padding-bottom:11px;border-bottom:1px solid var(--line);}
-.hero-facts .fact:last-child{border-bottom:0;padding-bottom:0;}
-.hero-facts .fact .k{font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding-top:3px;}
-.hero-bottom{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-top:16px;padding-bottom:22px;border-top:1px solid var(--line);}
-.scroll-hint{display:inline-flex;align-items:center;gap:10px;}
-.scroll-hint .arr{display:inline-block;animation:bob 2.2s ease-in-out infinite;}
-@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(4px)}}
+/* ============ MOBILE HEADER / BAR ============ */
+.m-head,.m-bar{display:none;}
 
-/* Tickertape */
-.ticker{background:var(--ink);color:var(--paper);overflow:hidden;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);}
-.ticker-track{display:flex;width:max-content;animation:ticker 42s linear infinite;will-change:transform;}
-.ticker-group{display:flex;align-items:center;gap:0;flex:none;}
-.ticker span{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;padding:13px 22px;white-space:nowrap;}
-.ticker span::after{content:"✳";margin-left:44px;opacity:.65;}
-@keyframes ticker{to{transform:translateX(-50%);}}
-@media (prefers-reduced-motion: reduce){.ticker-track{animation:none}.scroll-hint .arr{animation:none}.hero-kicker .pulse::after{animation:none}}
+/* ============ RUNNING HEAD + COVER ============ */
+.runhead{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:34px 0 15px;border-bottom:1px solid var(--line);font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+.runhead .l{font-weight:600;color:var(--ink);letter-spacing:.1em;}
 
-/* ============================================================
-   INDEX
-   ============================================================ */
-.section-head{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding-top:16px;border-top:1px solid var(--ink);}
-.index{padding-top:clamp(70px,9vw,130px);padding-bottom:clamp(40px,5vw,70px);}
-.index-title{margin:clamp(26px,3.6vw,52px) 0 clamp(24px,3vw,40px);font-size:clamp(34px,5.2vw,76px);font-weight:600;letter-spacing:-.045em;line-height:.98;}
-.index-title .serif{font-weight:400;letter-spacing:-.02em;}
-.index-list{border-top:1px solid var(--line-strong);}
-.index-row{display:grid;grid-template-columns:64px minmax(0,1.25fr) minmax(0,1fr) 150px 44px;gap:clamp(12px,2vw,28px);align-items:center;padding:clamp(18px,2vw,26px) 12px;border-bottom:1px solid var(--line);transition:background .25s ease,color .25s ease,padding .25s ease;}
-.index-row:hover{background:var(--ink);color:var(--paper);padding-left:24px;padding-right:24px;}
-.index-row .no{font-family:var(--mono);font-size:11px;letter-spacing:.1em;opacity:.7;}
-.index-row .name{font-size:clamp(20px,2.25vw,34px);font-weight:600;letter-spacing:-.03em;line-height:1.05;text-transform:uppercase;}
-.index-row .name .serif{font-weight:400;text-transform:none;letter-spacing:0;}
-.index-row .disc{font-size:14px;color:var(--muted);line-height:1.4;}
-.index-row:hover .disc{color:inherit;opacity:.75;}
-.index-row .yr{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-align:right;opacity:.8;}
-.index-row .arw{font-size:20px;text-align:right;transition:transform .25s;}
-.index-row:hover .arw{transform:translate(3px,-3px);}
+.cover{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,.82fr);gap:56px;padding:78px 0 66px;align-items:start;}
+.cover h1{margin:0;font-size:clamp(40px,4.4vw,58px);font-weight:600;line-height:1.02;letter-spacing:-.045em;}
+.eyebrow{margin-top:16px;font-size:9.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--muted);}
+.cover-role{margin-top:32px;font-size:15px;font-weight:500;color:#2b2b29;letter-spacing:-.012em;}
+.cover-cred{margin-top:10px;font-size:11px;line-height:1.85;color:var(--muted);}
+.cover-side{padding-top:6px;}
+.cover-side > p{font-size:13px;line-height:1.85;color:#6d6d69;max-width:350px;}
+.cover-rows{margin-top:26px;border-top:1px solid var(--line);padding-top:16px;display:flex;flex-direction:column;gap:9px;}
+.cover-rows .row{display:grid;grid-template-columns:72px 1fr;gap:14px;}
+.k{font-size:8.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint);line-height:2;}
+.v{font-size:11px;color:#4c4c4a;line-height:1.65;}
 
-/* ============================================================
-   PROJECT
-   ============================================================ */
-.project{padding-top:clamp(64px,8vw,120px);padding-bottom:clamp(70px,9vw,130px);border-top:1px solid var(--line-strong);}
-.project-head{display:grid;grid-template-columns:clamp(90px,10vw,160px) minmax(0,1fr);gap:clamp(16px,2.5vw,40px);align-items:start;}
-.p-no{font-family:var(--serif);font-style:italic;font-size:clamp(56px,7.6vw,110px);line-height:.78;letter-spacing:-.03em;color:var(--ink);}
-.p-kicker{margin:4px 0 14px;}
-.p-title{margin:0;font-size:clamp(42px,6.3vw,96px);font-weight:700;line-height:.9;letter-spacing:-.05em;text-transform:uppercase;}
-.p-title .serif{display:block;font-size:.44em;line-height:1.06;letter-spacing:-.015em;text-transform:none;margin-top:.18em;color:#2c2b27;}
-.p-title.long{font-size:clamp(34px,4.6vw,68px);line-height:.95;}
-.p-lede{margin:clamp(20px,2.6vw,34px) 0 0;max-width:780px;font-size:clamp(17px,1.55vw,23px);line-height:1.44;letter-spacing:-.01em;color:#1d1d1b;}
-.p-meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:26px;}
-.tag{display:inline-flex;align-items:center;border:1px solid var(--line-strong);border-radius:100px;padding:6px 12px;font-family:var(--mono);font-size:10px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;line-height:1.2;}
-.p-link{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:var(--paper);border-radius:100px;padding:8px 16px;font-family:var(--mono);font-size:10px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;transition:transform .2s ease,opacity .2s;}
-.p-link:hover{transform:translateY(-2px);opacity:.88;}
+/* ============ PROFILE / ABOUT ============ */
+.profile{border-top:1px solid var(--line);padding:62px 0 70px;display:grid;grid-template-columns:minmax(0,330px) minmax(0,1fr);gap:64px;align-items:start;}
+.profile h2{margin:0;font-size:26px;font-weight:600;line-height:1.22;letter-spacing:-.032em;}
+.profile .lede{margin-top:22px;font-size:13px;line-height:1.82;color:#333;}
+.profile .txt{margin-top:16px;font-size:11.5px;line-height:1.88;color:#6c6c68;}
+.profile .facts{margin-top:28px;}
+.index-cap{display:flex;justify-content:space-between;align-items:baseline;padding-bottom:10px;border-bottom:1px solid var(--line);font-size:8.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--faint);}
+.ix-row{display:grid;grid-template-columns:22px 1fr auto;gap:0 10px;align-items:baseline;padding:11px 0;border-bottom:1px solid var(--line-2);}
+.ix-row .n{font-size:8.5px;color:var(--faint);font-variant-numeric:tabular-nums;}
+.ix-row .t{font-size:12px;font-weight:600;letter-spacing:-.006em;line-height:1.45;}
+.ix-row .t i{font-style:normal;font-weight:400;color:var(--muted);}
+.ix-row .y{font-size:8.5px;color:var(--faint);font-variant-numeric:tabular-nums;letter-spacing:.01em;}
+.ix-row .d{grid-column:2 / span 2;margin-top:4px;font-size:10.5px;line-height:1.62;color:#8a8a86;}
+a.ix-row{transition:color .2s;}
+a.ix-row:hover .t{color:#000;}
+a.ix-row:hover .n{color:var(--ink);}
 
-.case-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:clamp(18px,2.6vw,40px);row-gap:clamp(24px,3vw,38px);margin-top:clamp(36px,4.6vw,64px);}
-.case-cell{border-top:1px solid var(--ink);padding-top:12px;min-width:0;}
-.case-cell h3{margin:0 0 10px;font-family:var(--mono);font-size:10px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);display:flex;gap:10px;align-items:baseline;}
-.case-cell h3 .idx{color:var(--ink);opacity:.55;}
-.case-cell p{margin:0;font-size:clamp(14px,1.04vw,16.5px);line-height:1.58;color:#22211e;}
-.case-cell.tools p{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;line-height:1.9;color:#22211e;}
-.c-role{grid-column:span 3;}
-.c-challenge{grid-column:span 5;}
-.c-approach{grid-column:span 4;}
-.c-outcome{grid-column:span 7;}
-.c-tools{grid-column:span 5;}
+/* ============ PROJECT ============ */
+.project{padding-bottom:78px;margin-bottom:84px;border-bottom:1px solid var(--line);}
+.project:last-of-type{border-bottom:0;margin-bottom:0;padding-bottom:24px;}
+.ph{display:flex;justify-content:space-between;align-items:baseline;gap:24px;padding:14px 0;border-bottom:1px solid var(--line);}
+.ph-l{display:flex;align-items:baseline;gap:11px;}
+.ph .no{font-size:9px;color:#bdbdb9;font-variant-numeric:tabular-nums;letter-spacing:.02em;}
+.ph .nm{font-size:10px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;}
+.ph .r{font-size:9px;color:#9c9c98;letter-spacing:.03em;text-align:right;}
+.ov{display:grid;grid-template-columns:minmax(0,330px) minmax(0,1fr);gap:56px;padding-top:46px;align-items:center;}
+.ov-t h2{margin:0;font-size:clamp(22px,2.3vw,30px);font-weight:600;line-height:1.18;letter-spacing:-.034em;}
+.ov-t h2.long{font-size:clamp(18px,1.9vw,23px);letter-spacing:-.028em;}
+.ov-t .sub{margin-top:12px;font-size:12px;line-height:1.55;color:var(--muted);letter-spacing:-.003em;}
+.ov-t .lede{margin-top:22px;font-size:13px;line-height:1.82;color:#333;letter-spacing:-.004em;}
+.facts{margin:24px 0 0;padding-top:18px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:13px;}
+.fact{display:grid;grid-template-columns:60px 1fr;gap:12px;align-items:start;}
+.fact dt{font-size:8.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--faint);line-height:2.05;}
+.fact dd{margin:0;font-size:11px;line-height:1.74;color:var(--body);letter-spacing:-.003em;}
+.tools{margin-top:26px;font-size:9.5px;color:#a5a5a1;letter-spacing:.01em;}
 
-/* ============================================================
-   GALLERY / FRAMES
-   ============================================================ */
-.gallery{margin-top:clamp(40px,5.4vw,80px);display:flex;flex-direction:column;gap:clamp(22px,2.8vw,38px);}
-.g-pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(16px,2vw,28px);align-items:start;}
-.g-pair.wide-left{grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);}
-.g-pair.wide-right{grid-template-columns:minmax(0,.65fr) minmax(0,1.35fr);}
-.g-three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,1.8vw,26px);align-items:start;}
-.g-four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(10px,1.4vw,20px);align-items:start;}
-.g-four .shot{border-radius:8px;}
-.g-four figcaption.cap{font-size:9px;letter-spacing:.05em;}
-figure{margin:0;min-width:0;}
-.shot{position:relative;border:1px solid rgba(12,12,12,.1);border-radius:12px;overflow:hidden;background:#deddd8;box-shadow:0 30px 60px -38px rgba(0,0,0,.5);}
-.shot.zoom{cursor:zoom-in;}
-.shot img{width:100%;height:auto;transition:transform .7s cubic-bezier(.2,.7,.2,1);}
-.shot.zoom:hover img{transform:scale(1.025);}
-.shot .zoom-chip{position:absolute;right:12px;bottom:12px;width:32px;height:32px;border-radius:50%;background:rgba(12,12,12,.82);color:#f2f1ec;font-family:var(--mono);font-size:15px;display:flex;align-items:center;justify-content:center;opacity:0;transform:translateY(4px);transition:opacity .25s,transform .25s;pointer-events:none;}
-.shot.zoom:hover .zoom-chip{opacity:1;transform:translateY(0);}
-.shot.plain{background:#fff;}
-figcaption.cap{display:flex;gap:10px;margin-top:10px;font-family:var(--mono);font-size:10px;font-weight:400;letter-spacing:.06em;line-height:1.6;text-transform:uppercase;color:var(--muted);}
-figcaption.cap .n{color:var(--ink);flex:none;}
+/* plates */
+.plate{margin-top:62px;}
+.plate + .plate{margin-top:66px;}
+.pl-head{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:12px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:9px;letter-spacing:.09em;text-transform:uppercase;color:#6f6f6b;}
+.pl-head .w{color:var(--faint);letter-spacing:.06em;white-space:nowrap;}
+.kicker{margin:24px 0 32px;font-size:12.5px;line-height:1.72;color:#5c5c58;letter-spacing:-.004em;max-width:760px;}
+.figs{display:grid;gap:34px 30px;align-items:start;}
+.figs.g2{grid-template-columns:repeat(2,minmax(0,1fr));}
+.figs.g1{grid-template-columns:minmax(0,1fr);}
+.figs.g4.ott{grid-template-columns:repeat(3,minmax(0,1fr)) 1.52fr;}
+.figs.solo{margin-top:34px;}
+.figs .span1:nth-child(odd){grid-column:1 / span 1;}
+.fig{margin:0;min-width:0;}
+.fig.small{max-width:480px;}
+.zoom{display:block;width:100%;line-height:0;cursor:zoom-in;overflow:hidden;}
+.zoom img{width:100%;height:auto;display:block;transition:opacity .25s ease;}
+.zoom:hover img{opacity:.9;}
+figcaption{margin-top:9px;font-size:10px;line-height:1.55;color:#8e8e8a;letter-spacing:-.002em;}
+figcaption b{font-weight:500;color:#bdbdb9;margin-right:6px;}
+figcaption .lab{display:block;margin-bottom:2px;font-size:8.5px;letter-spacing:.07em;text-transform:uppercase;color:#ababa7;}
+.notes{margin-top:38px;padding-top:15px;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px 28px;}
+.notes.n3{grid-template-columns:repeat(3,minmax(0,1fr));}
+.notes.n2{grid-template-columns:repeat(2,minmax(0,1fr));}
+.notes .k{margin-bottom:4px;font-size:8.5px;letter-spacing:.08em;text-transform:uppercase;color:#b3b3af;}
+.notes p{font-size:10.5px;line-height:1.64;color:#52524e;letter-spacing:-.002em;}
 
-/* browser chrome */
-.browser{border:1px solid rgba(12,12,12,.12);border-radius:14px;overflow:hidden;background:#f7f7f5;box-shadow:0 34px 70px -40px rgba(0,0,0,.5);}
-.browser .bar{height:34px;display:flex;align-items:center;gap:6px;padding:0 14px;background:#e8e7e2;border-bottom:1px solid rgba(12,12,12,.08);position:relative;}
-.browser .bar i{width:8px;height:8px;border-radius:50%;background:rgba(12,12,12,.22);display:block;}
-.browser .bar .url{position:absolute;left:50%;transform:translateX(-50%);font-family:var(--mono);font-size:9px;letter-spacing:.08em;color:#6f6e67;white-space:nowrap;background:rgba(255,255,255,.55);border:1px solid rgba(12,12,12,.07);border-radius:100px;padding:3px 14px;}
-.browser .screen{position:relative;overflow:hidden;background:#fff;}
-.browser .screen.zoom{cursor:zoom-in;}
-.browser .screen img{width:100%;height:auto;transition:transform .8s cubic-bezier(.2,.7,.2,1);}
-.browser .screen.zoom:hover img{transform:scale(1.02);}
-.browser .screen.clip{max-height:var(--clip,620px);}
-.browser .screen.clip img{width:100%;height:auto;}
-.browser .screen .zoom-chip{position:absolute;right:12px;bottom:12px;width:32px;height:32px;border-radius:50%;background:rgba(12,12,12,.82);color:#f2f1ec;font-family:var(--mono);font-size:15px;display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity .25s;pointer-events:none;}
-.browser .screen.zoom:hover .zoom-chip{opacity:1;}
+/* ============ EXPERIENCE ============ */
+.block{border-top:1px solid var(--line);padding:62px 0 66px;}
+.blk-top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:14px;font-size:8.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);}
+.blk-title{margin:0 0 34px;font-size:clamp(24px,2.6vw,32px);font-weight:600;line-height:1.2;letter-spacing:-.032em;}
+.exp-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,270px);gap:58px;align-items:start;}
+.roles{border-top:1px solid var(--line);}
+.role{display:grid;grid-template-columns:92px 1fr;gap:0 20px;padding:17px 0;border-bottom:1px solid var(--line-2);}
+.role .yr{padding-top:2px;font-size:9px;color:#a4a4a0;font-variant-numeric:tabular-nums;letter-spacing:.02em;}
+.role .org{font-size:12.5px;font-weight:600;letter-spacing:-.014em;line-height:1.35;}
+.role .ttl{margin-top:2px;font-size:10px;color:#7c7c78;letter-spacing:-.002em;}
+.role ul{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-direction:column;gap:3px;}
+.role li{position:relative;padding-left:9px;font-size:10.5px;line-height:1.68;color:#4c4c4a;letter-spacing:-.002em;}
+.role li::before{content:'';position:absolute;left:0;top:.72em;width:2px;height:2px;border-radius:50%;background:#c6c6c2;}
+.role .sc{margin-top:8px;font-size:8.5px;color:#b0b0ac;letter-spacing:.015em;}
+.exp-side .cap{margin-bottom:4px;font-size:8.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--faint);}
+.edu{padding:12px 0;border-top:1px solid var(--line);}
+.edu .dg{font-size:11px;font-weight:600;letter-spacing:-.01em;}
+.edu .sc{margin-top:2px;font-size:8.5px;color:#9c9c98;letter-spacing:.01em;}
+.edu p{margin-top:5px;font-size:9.5px;line-height:1.7;color:#6c6c68;}
+.skills{margin-top:22px;padding-top:16px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:10px;}
+.skills .k{margin-bottom:2px;}
+.skills p{font-size:9.5px;line-height:1.68;color:#5e5e5a;}
 
-/* phone frames */
-.phone-stage{display:flex;justify-content:center;align-items:flex-start;gap:clamp(14px,2.4vw,40px);padding:clamp(26px,4vw,56px) clamp(8px,2vw,32px);flex-wrap:wrap;}
-.phone{--w:clamp(170px,19vw,252px);width:var(--w);flex:none;background:#0a0a0a;border-radius:calc(var(--w)*.15);padding:calc(var(--w)*.03);box-shadow:0 40px 60px -34px rgba(0,0,0,.6),inset 0 0 0 1px rgba(255,255,255,.08);position:relative;}
-.phone::before{content:"";position:absolute;top:calc(var(--w)*.055);left:50%;transform:translateX(-50%);width:30%;height:calc(var(--w)*.045);border-radius:100px;background:#000;z-index:2;}
-.phone img{width:100%;height:auto;aspect-ratio:390/844;object-fit:cover;border-radius:calc(var(--w)*.12);cursor:zoom-in;transition:transform .5s cubic-bezier(.2,.7,.2,1);}
-.phone:hover img{transform:translateY(-6px);}
-.phone.lift{transform:translateY(clamp(-26px,-2vw,-10px));}
-.phone-cap{text-align:center;margin-top:8px;}
+/* ============ CONTACT ============ */
+.contact{border-top:1px solid var(--line);padding:62px 0 0;}
+.ct-kick{font-size:8.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--faint);}
+.ct-title{margin:14px 0 0;font-size:clamp(28px,3.3vw,42px);font-weight:600;line-height:1.24;letter-spacing:-.034em;}
+.ct-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:56px;margin-top:36px;align-items:start;}
+.ct-mail{display:inline-block;font-size:13.5px;font-weight:500;letter-spacing:-.005em;padding-bottom:4px;border-bottom:1px solid #cfcfcb;transition:border-color .2s;}
+.ct-mail:hover{border-color:var(--ink);}
+.ct-note{margin-top:24px;font-size:11px;line-height:1.82;color:#7c7c78;max-width:400px;}
+.ct-pdf{display:inline-block;margin-top:22px;font-size:10px;letter-spacing:.05em;color:#5c5c59;padding-bottom:3px;border-bottom:1px solid var(--line);transition:color .2s,border-color .2s;}
+.ct-pdf:hover{color:var(--ink);border-color:var(--ink);}
+.ct-rows{display:flex;flex-direction:column;}
+.ct-rows .row{display:grid;grid-template-columns:78px 1fr;gap:12px;align-items:baseline;padding:5px 0;}
+.ct-rows a{font-size:10.5px;color:#4c4c4a;border-bottom:1px solid transparent;transition:border-color .2s;}
+.ct-rows a:hover{border-color:var(--ink);}
+.ct-rows .val{font-size:10.5px;color:#4c4c4a;}
+.caps{margin-top:56px;}
+.caps-grid{margin-top:14px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px 28px;}
+.caps-grid .k{margin-bottom:5px;}
+.caps-grid p{font-size:10.5px;line-height:1.66;color:#52524e;}
+.ct-bottom{display:flex;justify-content:space-between;align-items:baseline;gap:24px;margin-top:58px;padding:18px 0 22px;border-top:1px solid var(--line);font-size:9.5px;color:#8e8e8a;}
+.ct-bottom .r{color:var(--faint);text-align:right;}
 
-/* stitched long page */
-.longpage{max-width:920px;margin:0 auto;}
-.longpage .screen img{display:block;width:100%;}
-.longpage .screen img + img{margin-top:-2px;}
-
-/* quotes / stat strip cards */
-.note-card{background:var(--ink);color:var(--paper);border-radius:14px;padding:clamp(24px,2.6vw,36px);display:flex;flex-direction:column;justify-content:space-between;gap:30px;min-height:260px;box-shadow:0 30px 60px -38px rgba(0,0,0,.5);}
-.note-card .q{font-family:var(--serif);font-size:clamp(26px,2.4vw,38px);line-height:1.12;letter-spacing:-.01em;}
-.note-card .q em{font-style:italic;}
-.note-card .facts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;border-top:1px solid rgba(242,241,236,.22);padding-top:16px;}
-.note-card .facts b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(28px,2.6vw,40px);line-height:1;}
-.note-card .facts span{display:block;margin-top:4px;font-family:var(--mono);font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted-d);line-height:1.5;}
-
-/* ============================================================
-   DARK SECTIONS — EXPERIENCE / CONTACT
-   ============================================================ */
-.dark{background:var(--dark);color:var(--light);}
-.dark .section-head{border-top-color:var(--light);}
-.dark .mono{color:var(--light);}
-.dark .muted{color:var(--muted-d);}
-.experience{padding-top:clamp(70px,8vw,120px);padding-bottom:clamp(60px,7vw,100px);}
-.exp-title{margin:clamp(26px,3.4vw,48px) 0 clamp(30px,4vw,56px);font-size:clamp(36px,5.4vw,82px);font-weight:600;letter-spacing:-.045em;line-height:.98;}
-.exp-title .serif{font-weight:400;color:var(--light);}
-.exp-list{border-top:1px solid var(--line-d);}
-.exp-item{display:grid;grid-template-columns:clamp(90px,9vw,150px) minmax(0,1.05fr) minmax(0,1.5fr);gap:clamp(14px,2.5vw,40px);padding:clamp(22px,2.6vw,34px) 0;border-bottom:1px solid var(--line-d);}
-.exp-item .yr{font-family:var(--mono);font-size:11px;letter-spacing:.1em;color:var(--muted-d);padding-top:5px;}
-.exp-item .org{font-size:clamp(20px,2vw,30px);font-weight:600;letter-spacing:-.03em;line-height:1.08;}
-.exp-item .role{display:block;margin-top:8px;font-family:var(--mono);font-size:10px;font-weight:400;letter-spacing:.11em;text-transform:uppercase;color:var(--muted-d);line-height:1.6;}
-.exp-item .desc p{margin:0 0 12px;color:#cfcec6;font-size:clamp(14px,1.02vw,16px);line-height:1.62;}
-.exp-item .desc p:last-child{margin-bottom:0;}
-.exp-item .desc .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;}
-.exp-item .desc .tag{border-color:rgba(242,241,236,.3);color:#cfcec6;font-size:9px;padding:5px 10px;}
-
-.edu-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2vw,28px);margin-top:clamp(30px,3.6vw,52px);}
-.edu-card{border-top:1px solid var(--line-d);padding-top:14px;}
-.edu-card .deg{font-size:clamp(18px,1.6vw,24px);font-weight:600;letter-spacing:-.02em;line-height:1.15;}
-.edu-card .school{margin-top:6px;font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted-d);line-height:1.6;}
-
-.skill-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,1.8vw,26px);margin-top:clamp(28px,3.4vw,46px);}
-.skill{border-top:1px solid var(--line-d);padding-top:12px;}
-.skill h4{margin:0 0 8px;font-family:var(--mono);font-size:10px;font-weight:500;letter-spacing:.13em;text-transform:uppercase;color:var(--muted-d);}
-.skill p{margin:0;font-size:13.5px;line-height:1.6;color:#dcdbd3;}
-
-/* Contact */
-.contact{padding-top:clamp(70px,8vw,120px);padding-bottom:clamp(30px,4vw,50px);border-top:1px solid var(--line-d);}
-.contact-kicker{margin:clamp(26px,3vw,40px) 0 0;}
-.contact-title{margin:clamp(14px,1.8vw,24px) 0 clamp(28px,4vw,56px);font-size:clamp(42px,7.4vw,120px);font-weight:600;letter-spacing:-.05em;line-height:.92;}
-.contact-title .serif{font-weight:400;letter-spacing:-.02em;display:block;}
-.contact-mail{display:inline-flex;align-items:baseline;gap:14px;font-size:clamp(22px,3.4vw,52px);font-weight:500;letter-spacing:-.03em;border-bottom:1px solid var(--line-d);padding-bottom:8px;transition:border-color .25s,opacity .25s;}
-.contact-mail:hover{border-color:var(--light);}
-.contact-mail .arr{font-family:var(--serif);font-style:italic;font-weight:400;}
-.contact-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,28px);margin-top:clamp(40px,5vw,70px);}
-.contact-col{border-top:1px solid var(--line-d);padding-top:12px;}
-.contact-col .k{font-family:var(--mono);font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted-d);margin-bottom:8px;}
-.contact-col a,.contact-col span{display:block;font-size:15px;line-height:1.65;color:#e7e6df;word-break:break-word;}
-.contact-col a{text-decoration:underline;text-decoration-color:rgba(242,241,236,.25);text-underline-offset:3px;transition:text-decoration-color .2s;}
-.contact-col a:hover{text-decoration-color:var(--light);}
-.site-footer{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;padding-top:26px;padding-bottom:26px;margin-top:clamp(50px,7vw,100px);border-top:1px solid var(--line-d);color:var(--muted-d);font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;}
-
-/* ============================================================
-   REVEAL
-   ============================================================ */
-[data-reveal]{opacity:0;transform:translateY(22px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1);}
-[data-reveal].in{opacity:1;transform:none;}
-@media (prefers-reduced-motion: reduce){[data-reveal]{opacity:1;transform:none;transition:none}}
-
-/* ============================================================
-   LIGHTBOX
-   ============================================================ */
-.lightbox{position:fixed;inset:0;z-index:500;background:rgba(8,8,8,.96);color:#f2f1ec;display:flex;align-items:center;justify-content:center;padding:clamp(18px,4vw,56px);opacity:0;visibility:hidden;transition:opacity .28s ease,visibility .28s;cursor:zoom-out;}
-.lightbox.open{opacity:1;visibility:visible;}
-.lightbox figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:14px;max-width:100%;max-height:100%;cursor:default;}
-.lightbox img{max-width:min(92vw,1500px);max-height:80vh;width:auto;height:auto;object-fit:contain;border-radius:6px;box-shadow:0 30px 80px rgba(0,0,0,.6);background:#111;}
-.lightbox figcaption{font-family:var(--mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:#b7b6ae;text-align:center;max-width:820px;line-height:1.7;}
-.lb-btn{position:absolute;top:clamp(12px,2vw,24px);font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#f2f1ec;border:1px solid rgba(242,241,236,.35);border-radius:100px;padding:9px 16px;transition:background .2s,color .2s;z-index:2;}
-.lb-btn:hover{background:#f2f1ec;color:#0b0b0b;}
-.lb-close{right:clamp(12px,2vw,24px);}
-.lb-count{left:clamp(12px,2vw,24px);pointer-events:none;position:absolute;top:clamp(12px,2vw,24px);font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:#b7b6ae;}
-.lb-nav{position:absolute;top:50%;transform:translateY(-50%);width:46px;height:46px;border:1px solid rgba(242,241,236,.3);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px;transition:background .2s,color .2s;}
-.lb-nav:hover{background:#f2f1ec;color:#0b0b0b;}
-.lb-prev{left:clamp(8px,1.6vw,22px);}
-.lb-next{right:clamp(8px,1.6vw,22px);}
+/* ============ LIGHTBOX ============ */
+.lightbox{position:fixed;inset:0;z-index:500;display:none;flex-direction:column;background:rgba(252,252,250,.985);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);}
+.lightbox.open{display:flex;}
+.lb-top{display:flex;justify-content:space-between;align-items:center;padding:20px 26px;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+.lb-top button{font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);padding:4px 0;}
+.lb-stage{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;gap:18px;padding:0 26px 12px;}
+.lb-fig{margin:0;display:flex;flex-direction:column;align-items:center;min-width:0;max-width:100%;}
+.lb-fig img{max-width:min(1200px,calc(100vw - 140px));max-height:calc(100vh - 190px);width:auto;height:auto;object-fit:contain;box-shadow:0 1px 0 rgba(0,0,0,.04);}
+.lb-fig figcaption{margin-top:14px;max-width:720px;text-align:center;font-size:10.5px;line-height:1.6;color:#7c7c78;}
+.lb-nav{flex:0 0 auto;width:36px;height:36px;font-size:14px;color:#6c6c68;transition:color .2s;}
+.lb-nav:hover{color:var(--ink);}
+.lb-foot{padding:0 26px 22px;text-align:center;font-size:8.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);}
 body.lb-open{overflow:hidden;}
 
-/* ============================================================
-   RESPONSIVE
-   ============================================================ */
-@media (max-width:1100px){
-  .c-role{grid-column:span 4;}
-  .c-challenge{grid-column:span 8;}
-  .c-approach{grid-column:span 5;}
-  .c-outcome{grid-column:span 7;}
-  .c-tools{grid-column:span 12;}
-  .skill-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
-  .exp-item{grid-template-columns:clamp(80px,9vw,120px) minmax(0,.9fr) minmax(0,1.4fr);}
+/* ============ RESPONSIVE ============ */
+@media (max-width:1180px){
+  .ov{gap:40px;grid-template-columns:minmax(0,310px) minmax(0,1fr);}
+  .profile{gap:44px;grid-template-columns:minmax(0,300px) minmax(0,1fr);}
+  .exp-grid{gap:40px;}
 }
-@media (max-width:820px){
-  .nav a.hide-m{display:none;}
-  .hero-sub{grid-template-columns:1fr;align-items:start;}
-  .hero-facts{max-width:520px;}
-  .index-row{grid-template-columns:40px minmax(0,1fr) 36px;row-gap:4px;}
-  .index-row .disc{grid-column:2;grid-row:2;}
-  .index-row .yr{display:none;}
-  .index-row .arw{grid-column:3;grid-row:1 / span 2;align-self:center;}
-  .project-head{grid-template-columns:1fr;gap:14px;}
-  .p-no{font-size:64px;}
-  .case-grid{grid-template-columns:1fr;row-gap:24px;}
-  .c-role,.c-challenge,.c-approach,.c-outcome,.c-tools{grid-column:1 / -1;}
-  .g-pair,.g-pair.wide-left,.g-pair.wide-right,.g-three{grid-template-columns:1fr;}
-  .g-four{grid-template-columns:repeat(2,minmax(0,1fr));}
-  .exp-item{grid-template-columns:1fr;gap:12px;}
-  .exp-item .yr{padding-top:0;}
-  .edu-grid{grid-template-columns:1fr;}
-  .skill-grid{grid-template-columns:1fr 1fr;}
-  .contact-grid{grid-template-columns:1fr;}
-  .hero-name{white-space:normal;}
-  .hero-bottom{flex-wrap:wrap;}
-  .phone{--w:min(64vw,250px);}
-  .phone.lift{transform:none;}
-  .browser .screen.clip{max-height:440px;}
+@media (max-width:960px){
+  html{scroll-padding-top:102px;}
+  .side{display:none;}
+  .shell{display:block;}
+  .wrap{padding:0 20px 64px;max-width:760px;}
+  .m-head{display:flex;position:sticky;top:0;z-index:320;height:44px;align-items:center;justify-content:space-between;padding:0 20px;background:rgba(255,255,255,.95);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);}
+  .m-brand{font-size:11.5px;font-weight:600;letter-spacing:.05em;}
+  .m-head-r{display:flex;gap:16px;font-size:9px;letter-spacing:.09em;text-transform:uppercase;color:#5c5c59;}
+  .m-bar{display:flex;position:sticky;top:44px;z-index:319;gap:18px;padding:0 20px;background:rgba(255,255,255,.95);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);overflow-x:auto;white-space:nowrap;scrollbar-width:none;-ms-overflow-style:none;}
+  .m-bar::-webkit-scrollbar{display:none;}
+  .m-bar a{flex:0 0 auto;padding:11px 0;font-size:9px;letter-spacing:.09em;text-transform:uppercase;color:#9c9c98;border-bottom:1px solid transparent;}
+  .m-bar a b{font-weight:500;color:#c4c4c0;margin-right:4px;}
+  .m-bar a.active{color:var(--ink);border-bottom-color:var(--ink);}
+  .m-bar a.active b{color:var(--ink);}
+  .runhead{padding-top:22px;}
+  .cover{grid-template-columns:1fr;gap:34px;padding:44px 0 50px;}
+  .cover h1{font-size:clamp(36px,10.5vw,50px);}
+  .profile{grid-template-columns:1fr;gap:38px;padding:44px 0 54px;}
+  .ov{grid-template-columns:1fr;gap:30px;padding-top:32px;align-items:start;}
+  .ph{flex-direction:column;gap:4px;align-items:flex-start;}
+  .ph .r{text-align:left;}
+  .plate{margin-top:44px;}
+  .kicker{margin:20px 0 24px;}
+  .exp-grid{grid-template-columns:1fr;gap:34px;}
+  .ct-grid{grid-template-columns:1fr;gap:32px;}
+  .caps-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .notes,.notes.n3,.notes.n4{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .ct-bottom{flex-direction:column;gap:6px;}
+  .ct-bottom .r{text-align:left;}
+  .project{padding-bottom:52px;margin-bottom:54px;}
+  .block,.contact{padding-top:44px;}
+  .figs{gap:26px 16px;}
+  .figs.g4.ott{grid-template-columns:repeat(3,minmax(0,1fr));}
+  .figs.g4.ott .fig:nth-child(4){grid-column:1 / -1;max-width:320px;}
+  .figs .span1:nth-child(odd){grid-column:auto;}
+  .lb-fig img{max-width:calc(100vw - 40px);max-height:calc(100vh - 180px);}
+  .lb-nav{position:fixed;bottom:20px;width:34px;height:34px;}
+  .lb-prev{left:22px;}
+  .lb-next{right:22px;}
+  .lb-foot{padding-bottom:30px;}
 }
-@media (max-width:520px){
-  .brand span.full{display:none;}
-  .hero-kicker .rule,.hero-kicker .mono:last-child{display:none;}
-  .nav{gap:14px;}
-  .hero-top .mono:last-child{display:none;}
-  .skill-grid{grid-template-columns:1fr;}
-  .note-card .facts{grid-template-columns:1fr 1fr;}
-  .lb-nav{display:none;}
+@media (max-width:560px){
+  .figs.g2{grid-template-columns:1fr;}
+  .notes,.notes.n2,.notes.n3,.notes.n4{grid-template-columns:1fr;}
+  .cover-rows .row{grid-template-columns:66px 1fr;}
+  .role{grid-template-columns:70px 1fr;gap:0 14px;}
+  .facts{margin-top:20px;}
+  .fact{grid-template-columns:56px 1fr;}
+  .ix-row .y{display:none;}
+  .lb-fig img{max-height:calc(100vh - 200px);}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto;}
+  *,*::before,*::after{transition:none !important;animation:none !important;}
 }
 </style>
 </head>
 <body>
-
-<!-- ============================ HEADER ============================ -->
-<header class="site-header">
-  <div class="inner">
-    <a class="brand" href="#top" aria-label="Nayoung Kim — back to top">
-      <span class="dot" aria-hidden="true"></span>
-      <span>NAYOUNG KIM</span><span class="full">— PORTFOLIO 2026</span>
-    </a>
-    <nav class="nav" aria-label="Primary">
-      <a href="#work">Work</a>
-      <a href="#experience" class="hide-m">Experience</a>
-      <a href="#contact">Contact</a>
-      <a class="nav-cta" href="./assets/Nayoung_Kim_Portfolio_2026.pdf" download>PDF ↓</a>
-    </nav>
-  </div>
-</header>
-
+<header class="m-head"><a class="m-brand" href="#top">NAYOUNG KIM</a><div class="m-head-r"><a href="mailto:kim.nayoung.esther@gmail.com">Email</a><a href="./assets/Nayoung_Kim_Portfolio_2026.pdf" download>PDF ↓</a></div></header><nav class="m-bar" aria-label="Index"><a href="#about" data-spy="about">About</a><a href="#swissre" data-spy="swissre"><b>01</b>SWISS RE</a><a href="#dodam" data-spy="dodam"><b>02</b>DODAM</a><a href="#durumoa" data-spy="durumoa"><b>03</b>DURU-MOA</a><a href="#ott" data-spy="ott"><b>04</b>OTT MOBILE</a><a href="#organelle" data-spy="organelle"><b>05</b>ORGANELLE</a><a href="#dental" data-spy="dental"><b>06</b>DENTAL CLINIC</a><a href="#walkitpaw" data-spy="walkitpaw"><b>07</b>WALK IT PAW!</a><a href="#tripdog" data-spy="tripdog"><b>08</b>TRIPDOG</a><a href="#experience" data-spy="experience">Experience</a><a href="#contact" data-spy="contact">Contact</a></nav>
+<div class="shell">
+<aside class="side" aria-label="Index and links"><div class="side-top"><a class="side-name" href="#top">NAYOUNG KIM</a><p class="side-role">Brand, Service &amp; UX Designer</p><p class="side-intro">Service design, UX research and brand systems — based in South Korea, open to remote worldwide.</p></div><nav class="side-nav" aria-label="Portfolio index"><div class="side-cap"><span>Index</span><span>08 Projects</span></div><ol><li><a href="#swissre" data-spy="swissre"><span class="n">01</span><span class="t">SWISS RE <i>— Corporate & ESG</i></span></a></li><li><a href="#dodam" data-spy="dodam"><span class="n">02</span><span class="t">DODAM <i>— Parent–Teacher</i></span></a></li><li><a href="#durumoa" data-spy="durumoa"><span class="n">03</span><span class="t">DURU-MOA <i>— Collaboration Platform</i></span></a></li><li><a href="#ott" data-spy="ott"><span class="n">04</span><span class="t">OTT MOBILE DETAIL UI <i>— Content Screens</i></span></a></li><li><a href="#organelle" data-spy="organelle"><span class="n">05</span><span class="t">ORGANELLE <i>— Brand & Packaging</i></span></a></li><li><a href="#dental" data-spy="dental"><span class="n">06</span><span class="t">365 SEOUL SOO DENTAL CLINIC <i>— Teunteuni</i></span></a></li><li><a href="#walkitpaw" data-spy="walkitpaw"><span class="n">07</span><span class="t">WALK IT PAW! <i>— Dog Walking App</i></span></a></li><li><a href="#tripdog" data-spy="tripdog"><span class="n">08</span><span class="t">TRIPDOG <i>— Pet Air Travel</i></span></a></li></ol><div class="side-sub"><a href="#about" data-spy="about">About</a><a href="#experience" data-spy="experience">Experience</a><a href="#contact" data-spy="contact">Contact</a></div></nav><div class="side-bottom"><a class="side-pdf" href="./assets/Nayoung_Kim_Portfolio_2026.pdf" download>PDF Download ↓</a><div class="side-links"><a href="https://orcid.org/0009-0009-4327-3424" target="_blank" rel="noopener">ORCID ↗</a><a href="https://www.linkedin.com/in/%EB%82%98%EC%98%81-%EA%B9%80-a2673b289/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="mailto:kim.nayoung.esther@gmail.com">Email</a></div><p class="side-loc">South Korea · Open to remote worldwide</p></div></aside>
 <main id="top">
-
-<!-- ============================ HERO ============================ -->
-<section class="hero">
-  <div class="wrap" style="display:flex;flex-direction:column;flex:1;">
-    <div class="hero-top">
-      <span class="mono">Portfolio — 2026 Edition</span>
-      <span class="mono">Selected Work / 08 Projects / 2019—2026</span>
-    </div>
-
-    <div class="hero-main">
-      <div class="hero-kicker">
-        <span class="pulse" aria-hidden="true"></span>
-        <span class="mono">Available for remote &amp; freelance engagements — Worldwide</span>
-        <span class="rule" aria-hidden="true"></span>
-        <span class="mono">Brand · Service · UX</span>
-      </div>
-
-      <h1 class="hero-name">
-        <span class="line">NAYOUNG</span>
-        <span class="line line-2"><span>KIM</span><span class="mark">portfolio<sup>©</sup></span></span>
-      </h1>
-
-      <div class="hero-sub">
-        <div>
-          <p class="role">Brand, Service &amp; <span class="serif">UX Designer</span></p>
-          <p class="statement">I design end-to-end services and digital products — from qualitative field research and service blueprints to brand systems, editorial design and interface systems. Six-plus years of end-to-end design leadership, grounded in how people actually behave.</p>
-        </div>
-        <div class="hero-facts">
-          <div class="fact"><span class="k">Education</span><span>M.Des in Service Design — Ewha Womans University<br>B.A. in Marketing — Anglia Ruskin University, UK</span></div>
-          <div class="fact"><span class="k">Based</span><span>South Korea · Open to Remote Worldwide</span></div>
-          <div class="fact"><span class="k">Focus</span><span>Service Design · UX Research · Brand &amp; Editorial · AI Products</span></div>
-        </div>
-      </div>
-    </div>
-
-    <div class="hero-bottom">
-      <a class="scroll-hint mono" href="#work">Scroll to explore <span class="arr" aria-hidden="true">↓</span></a>
-      <span class="mono">M.Des in Service Design · B.A. in Marketing (UK)</span>
-      <span class="mono">Based in South Korea · Open to Remote Worldwide</span>
-    </div>
-  </div>
-</section>
-
-<!-- ticker -->
-<div class="ticker" aria-hidden="true">
-  <div class="ticker-track">
-    <div class="ticker-group">
-      <span>Service Design</span><span>UX Research</span><span>Service Blueprinting</span><span>AI Product Design</span><span>Brand Systems</span><span>Editorial Design</span><span>Packaging</span><span>Character IP</span><span>Usability Testing</span><span>Human-Centered Design</span>
-    </div>
-    <div class="ticker-group">
-      <span>Service Design</span><span>UX Research</span><span>Service Blueprinting</span><span>AI Product Design</span><span>Brand Systems</span><span>Editorial Design</span><span>Packaging</span><span>Character IP</span><span>Usability Testing</span><span>Human-Centered Design</span>
-    </div>
-  </div>
+<div class="wrap">
+<div class="runhead"><span class="l">Portfolio — 2026</span><span>Selected Work 08 · 2019—2026</span></div><section class="cover" aria-label="Introduction"><div><h1>NAYOUNG KIM</h1><div class="eyebrow">Design Portfolio</div><p class="cover-role">Brand, Service &amp; UX Designer</p><p class="cover-cred">M.Des in Service Design — Ewha Womans University<br>B.A. in Marketing — Anglia Ruskin University, UK</p></div><div class="cover-side"><p>From qualitative research to brand systems, editorial and interface — I design end-to-end services that work for people.</p><div class="cover-rows"><div class="row"><span class="k">Focus</span><span class="v">Service Design · UX Research · Brand &amp; Editorial · Character IP</span></div><div class="row"><span class="k">Based</span><span class="v">South Korea · Open to remote worldwide</span></div></div></div></section>
+<section class="profile" id="about" aria-label="About"><div><h2>Selected work,<br>in detail.</h2><p class="lede">From qualitative field research and service blueprints to brand systems, editorial design and interface systems — I design services and digital products end to end.</p><p class="txt">Six-plus years of end-to-end design leadership across brand systems, editorial and packaging design, character IP, and user-centered digital products. I bridge commercial strategy with qualitative user research — conducting in-depth interviews, service blueprinting, usability validation and design critique, and carrying projects from concept to launch.</p><dl class="facts"><div class="fact"><dt>Education</dt><dd>M.Des in Service Design — Ewha Womans University, graduated Feb 2025<br>B.A. in Marketing — Anglia Ruskin University, UK</dd></div><div class="fact"><dt>Focus</dt><dd>Service Design · UX Research · Brand &amp; Editorial · AI Products · Character IP</dd></div><div class="fact"><dt>Contact</dt><dd>kim.nayoung.esther@gmail.com<br>LinkedIn · ORCID 0009-0009-4327-3424</dd></div></dl></div><div class="profile-index"><div class="index-cap"><span>Index — Selected Work 08</span><span>2019—2026 · 08 Projects</span></div><a class="ix-row" href="#swissre"><span class="n">01</span><span class="t">SWISS RE <i>— Corporate & ESG</i></span><span class="y">2019—2023</span><span class="d">Editorial Design · ESG Reporting · Data Visualization. Multilingual brochures and presentation systems.</span></a>
+<a class="ix-row" href="#dodam"><span class="n">02</span><span class="t">DODAM <i>— Parent–Teacher</i></span><span class="y">2023</span><span class="d">Service Design · UI/UX · EdTech. Parent–teacher platform proposal with an AI helper workspace and companion app.</span></a>
+<a class="ix-row" href="#durumoa"><span class="n">03</span><span class="t">DURU-MOA <i>— Collaboration Platform</i></span><span class="y"></span><span class="d">Web Design · UX/UI · Character Design. Team collaboration platform built around Coffee Chat, Mentoring and Fun Time.</span></a>
+<a class="ix-row" href="#ott"><span class="n">04</span><span class="t">OTT MOBILE DETAIL UI <i>— Content Screens</i></span><span class="y"></span><span class="d">UI Design · Visual Hierarchy · Mobile. Six content detail screens applying a consistent dark UI hierarchy across key art.</span></a>
+<a class="ix-row" href="#organelle"><span class="n">05</span><span class="t">ORGANELLE <i>— Brand & Packaging</i></span><span class="y"></span><span class="d">Brand Identity · Packaging Design · Cosmetics. Cosmetic brand renewed with a minimal custom logotype and botanical packaging.</span></a>
+<a class="ix-row" href="#dental"><span class="n">06</span><span class="t">365 SEOUL SOO DENTAL CLINIC <i>— Teunteuni</i></span><span class="y"></span><span class="d">Character Design · 3D Mascot · Print Collateral. Original 3D dental mascot system, character lineup and patient care cards.</span></a>
+<a class="ix-row" href="#walkitpaw"><span class="n">07</span><span class="t">WALK IT PAW! <i>— Dog Walking App</i></span><span class="y">2022</span><span class="d">Service Design · Mobile UI · Pitch Deck. Location-based dog walking app UI, illustration system and 16-slide pitch deck.</span></a>
+<a class="ix-row" href="#tripdog"><span class="n">08</span><span class="t">TRIPDOG <i>— Pet Air Travel</i></span><span class="y">2024</span><span class="d">Service Design · UX Research · M.Des Thesis. 26-participant research, personas, journey map, blueprint, 1st → 2nd UI iteration, business model canvas.</span></a></div></section>
+<section class="project" id="swissre" aria-labelledby="swissre-t"><header class="ph"><div class="ph-l"><span class="no">01</span><span class="nm">SWISS RE</span></div><div class="r">Editorial Design · ESG Communications · 2019—2023</div></header><div class="ov"><div class="ov-t"><h2 id="swissre-t">SWISS RE</h2><p class="sub">Corporate &amp; ESG communications system</p><p class="lede">Corporate profile and ESG communications — a multilingual brochure and presentation system that turns complex global risk and sustainability data into clear, confident editorial pages.</p><dl class="facts"><div class="fact"><dt>Role</dt><dd>Designer at Design Loft (client: Swiss Re). Editorial layout and infographic systems, art direction and production.</dd></div><div class="fact"><dt>Challenge</dt><dd>Translating risk transfer, climate resilience and a 1990–2021 growth story into one consistent visual language across print, screen and language editions.</dd></div><div class="fact"><dt>Approach</dt><dd>A flexible editorial grid with a brand green and slate palette. Data as the hero — a stepped timeline, circular risk diagrams and icon-led pillars — with layouts reflowed for each edition.</dd></div><div class="fact"><dt>Outcome</dt><dd>Multilingual ESG brochure series · Corporate introduction presentations · Infographic spreads · Print advertising and seminar branding.</dd></div></dl><p class="tools">Tools — InDesign · Illustrator · Photoshop</p></div><figure class="fig "><button class="zoom" type="button" data-zoom="assets/swissre-isometric.jpg" data-cap="ESG brochure system — isometric overview of covers and interior spreads." aria-label="Enlarge image: ESG brochure system — isometric overview of covers and interior spreads."><img src="assets/swissre-isometric.jpg" alt="ESG brochure system — isometric overview of covers and interior spreads." width="4000" height="2252" loading="lazy" decoding="async"></button><figcaption><b>Fig.</b>ESG brochure system — isometric overview of covers and interior spreads.</figcaption></figure></div><div class="plate"><div class="pl-head"><span>Brochure &amp; Editorial System</span><span class="w">Work 01 / 02</span></div><p class="kicker">“Transforming Tomorrow Together” — a global risk and ESG story told through one editorial system.</p><div class="figs g2"><figure class="fig "><button class="zoom" type="button" data-zoom="assets/swissre-brochure.jpg" data-cap="Flat lay — cover, feature spread and the 1990–2021 growth timeline." aria-label="Enlarge image: Flat lay — cover, feature spread and the 1990–2021 growth timeline."><img src="assets/swissre-brochure.jpg" alt="Flat lay — cover, feature spread and the 1990–2021 growth timeline." width="4000" height="2252" loading="lazy" decoding="async"></button><figcaption><b>Fig.</b>Flat lay — cover, feature spread and the 1990–2021 growth timeline.</figcaption></figure><figure class="fig "><button class="zoom" type="button" data-zoom="assets/swissre-detail.jpg" data-cap="Detail — the circular risk framework and the four-pillar structure." aria-label="Enlarge image: Detail — the circular risk framework and the four-pillar structure."><img src="assets/swissre-detail.jpg" alt="Detail — the circular risk framework and the four-pillar structure." width="1520" height="1441" loading="lazy" decoding="async"></button><figcaption><b>Fig.</b>Detail — the circular risk framework and the four-pillar structure.</figcaption></figure></div></div><div class="plate"><div class="pl-head"><span>Print Advertising</span><span class="w">Work 02 / 02</span></div><p class="kicker">Designing risk as “Re” — full-width and quarter-page ads in The Insurance Times, 24 April 2023.</p><div class="figs g2"><figure class="fig "><button class="zoom" type="button" data-zoom="assets/swissre-printad-banner.jpg" data-cap="Full-width — the risk map over Alpine terrain: emerging risks, regulatory change, competition, macro-economic environment." aria-label="Enlarge image: Full-width — the risk map over Alpine terrain: emerging risks, regulatory change, competition, macro-economic environment."><img src="assets/swissre-printad-banner.jpg" alt="Full-width — the risk map over Alpine terrain: emerging risks, regulatory change, competition, macro-economic environment." width="2000" height="946" loading="lazy" decoding="async"></button><figcaption><b>Fig.</b>Full-width — the risk map over Alpine terrain: emerging risks, regulatory change, competition, macro-economic environment.</figcaption></figure><figure class="fig "><button class="zoom" type="button" data-zoom="assets/swissre-printad-sheet.jpg" data-cap="Published page — the ad as it ran, with two further visual routes: partnership (climbing) and precision (a dart on a blueprint)." aria-label="Enlarge image: Published page — the ad as it ran, with two further visual routes: partnership (climbing) and precision (a dart on a blueprint)."><img src="assets/swissre-printad-sheet.jpg" alt="Published page — the ad as it ran, with two further visual routes: partnership (climbing) and precision (a dart on a blueprint)." width="1920" height="1080" loading="lazy" decoding="async"></button><figcaption><b>Fig.</b>Published page — the ad as it ran, with two further visual routes: partnership (climbing) and precision (a dart on a blueprint).</figcaption></figure></div><div class="notes n4"><div><div class="k">Campaign</div><p>Designing risk as “Re”</p></div><div><div class="k">Placement</div><p>The Insurance Times · 24 Apr 2023</p></div><div><div class="k">Formats</div><p>Full-width · Quarter page</p></div><div><div class="k">Art direction</div><p>Partnership · Risk map · Precision</p></div></div></div></section>
+<section class="project" id="dodam" aria-labelledby="dodam-t"><header class="ph"><div class="ph-l"><span class="no">02</span><span class="nm">DODAM</span></div><div class="r">Service Design · UI/UX · EdTech · 2023</div></header><div class="ov"><div class="ov-t"><h2 id="dodam-t">DODAM</h2><p class="sub">Parent–teacher communication platform &amp; AI helper</p><p class="lede">A service concept that makes parent–teacher communication warmer and clearer. An AI helper drafts messages on teachers’ behalf, paired with a companion app.</p><dl class="facts"><div class="fact"><dt>Role</dt><dd>Service &amp; UI Designer — concept development, interface design, visual system and proposal deck.</dd></div><div class="fact"><dt>Challenge</dt><dd>Teachers answer the same questions again and again, while parents hesitate to reach out amid fragmented updates. Communication had to demand less effort without feeling cold.</dd></div><div class="fact"><dt>Approach</dt><dd>Starting from one value — “communication with care” — we shaped teacher and parent touchpoints into an AI helper workspace and a companion app. Dashboard, message and calendar screens with a blue-and-white identity.</dd></div><div class="fact"><dt>Outcome</dt><dd>Service concept &amp; proposal deck · AI helper web workspace · Companion app UI (“Healing Talk”) · Interface components.</dd></div></dl><p class="tools">Tools — Figma · Photoshop · Illustrator · InDesign</p></div><figure class="fig "><button class="zoom" type="button" data-zoom="assets/dodam-isometric.jpg" data-cap="DODAM service — isometric overview of the AI helper workspace and companion app." aria-label="Enlarge image: DODAM service — isometric overview of the AI helper workspace and companion app."><img src="assets/dodam-isometric.jpg" alt="DODAM service — isometric overview of the AI helper workspace and companion app." width="4000" height="2394" loading="lazy" decoding="async"></button><figcaption><b>Fig.</b>DODAM service — isometric overview of the AI helper workspace and companion app.</figcaption></figure></div><div class="plate"><div class="pl-head"><span>Interface</span><span class="w">Work 01 / 01</span></div><p class="kicker">“Communication with care” — the AI helper takes on the routine so teachers can keep the human part.</p><div class="figs g2"><figure class="fig "><button class="zoom" type="button" data-zoom="assets/dodam-web.jpg" data-cap="AI helper web workspace — message screen and analytics dashboard." aria-label="Enlarge image: AI helper web workspace — message screen and analytics dashboard."><img src="assets/dodam-web.jpg" alt="AI helper web workspace — message screen and analytics dashboard." width="4000" height="2252" loading="lazy" decoding="async"></button><figcaption><b>Fig.</b>AI helper web workspace — message screen and analytics dashboard.</figcaption></figure><figure class="fig "><button class="zoom" type="button" data-zoom="assets/dodam-detail.jpg" data-cap="Detail — the “communication with care” key visual and AI helper UI modules." aria-label="Enlarge image: Detail — the “communication with care” key visual and AI helper UI modules."><img src="assets/dodam-detail.jpg" alt="Detail — the “communication with care” key visual and AI helper UI modules." width="2320" height="1700" loading="lazy" decoding="async"></button><figcaption><b>Fig.</b>Detail — the “communication with care” key visual and AI helper UI modules.</figcaption></figure></div></div></section>
+<section class="project" id="durumoa" aria-labelledby="durumoa-t"><header class="ph"><div class="ph-l"><span class="no">03</span><span class="nm">DURU-MOA</span></div><div class="r">Web Design · UX/UI · Character Design</div></header><div class="ov"><div class="ov-t"><h2 id="durumoa-t">DURU-MOA</h2><p class="sub">Internal team collaboration platform &amp; character</p><p class="lede">A web platform that helps colleagues connect through Coffee Chats, Mentoring and Fun Time. I designed the full site — from structure and brand voice to session listings and application flows — and created the “Duru” character.</p><dl class="facts"><div class="fact"><dt>Role</dt><dd>Web &amp; UX Designer · Character Designer — information architecture, UI design, visual identity and mascot design.</dd></div><div class="fact"><dt>Challenge</dt><dd>Internal collaboration programmes often exist only on paper and feel formal. The structure had to feel easy to browse and genuinely fun to join — for juniors and leaders alike.</dd></div><div class="fact"><dt>Approach</dt><dd>Structured the service around three programmes and gave it an honest, warm tone. A landing page, programme cards, mentor profiles with one-tap application states, a story video, and a character system that appears throughout as host.</dd></div><div class="fact"><dt>Outcome</dt><dd>Landing and programme pages · Mentor &amp; session listing UI · Application flow states · “Duru” mascot and speech-bubble graphic system.</dd></div></dl><p class="tools">Tools — Figma · Photoshop · Illustrator · InDesign</p></div><figure class="fig "><button class="zoom" type="button" data-zoom="assets/durumoa-character.jpg" data-cap="Duru character — speech-bubble motif “Join in, all together!” Appears throughout the service as host and call to action." aria-label="Enlarge image: Duru character — speech-bubble motif “Join in, all together!” Appears throughout the service as host and call to action."><img src="assets/durumoa-character.jpg" alt="Duru character — speech-bubble motif “Join in, all together!” Appears throughout the service as host and call to action." width="1024" height="497" loading="lazy" decoding="async"></button><figcaption><b>Fig.</b>Duru character — speech-bubble motif “Join in, all together!” Appears throughout the service as host and call to action.</figcaption></figure></div><div class="plate"><div class="pl-head"><span>Web &amp; Character</span><span class="w">Work 01 / 01</span></div><p class="kicker">Coffee Chats, Mentoring, Fun Time — three programmes and one warm invitation.</p><div class="figs g2"><figure class="fig "><button class="zoom" type="button" data-zoom="assets/durumoa-01.jpg" data-cap="Landing — hero visual, the “Join us together” character band and programme introduction." aria-label="Enlarge image: Landing — hero visual, the “Join us together” character band and programme introduction."><img src="assets/durumoa-01.jpg" alt="Landing — hero visual, the “Join us together” character band and programme introduction." width="2560" height="2255" loading="lazy" decoding="async"></button><figcaption><b>Fig.</b>Landing — hero visual, the “Join us together” character band and programme introduction.</figcaption></figure><figure class="fig "><button class="zoom" type="button" data-zoom="assets/durumoa-02.jpg" data-cap="Programme cards — Coffee Chat, Mentoring &amp; Fun Time, mentor profiles and session booking." aria-label="Enlarge image: Programme cards — Coffee Chat, Mentoring &amp; Fun Time, mentor profiles and session booking."><img src="assets/durumoa-02.jpg" alt="Programme cards — Coffee Chat, Mentoring &amp; Fun Time, mentor profiles and session booking." width="2560" height="2263" loading="lazy" decoding="async"></button><figcaption><b>Fig.</b>Programme cards — Coffee Chat, Mentoring &amp; Fun Time, mentor profiles and session booking.</figcaption></figure><figure class="fig span1"><button class="zoom" type="button" data-zoom="assets/durumoa-03.jpg" data-cap="Session listing &amp; story — mentor profiles, available time slots, application states and the story video." aria-label="Enlarge image: Session listing &amp; story — mentor profiles, available time slots, application states and the story video."><img src="assets/durumoa-03.jpg" alt="Session listing &amp; story — mentor profiles, available time slots, application states and the story video." width="2560" height="2255" loading="lazy" decoding="async"></button><figcaption><b>Fig.</b>Session listing &amp; story — mentor profiles, available time slots, application states and the story video.</figcaption></figure></div></div></section>
+<section class="project" id="ott" aria-labelledby="ott-t"><header class="ph"><div class="ph-l"><span class="no">04</span><span class="nm">OTT MOBILE DETAIL UI</span></div><div class="r">UI Design · Visual Hierarchy · Mobile</div></header><div class="ov"><div class="ov-t"><h2 id="ott-t">OTT MOBILE DETAIL UI</h2><p class="sub">Content detail screens &amp; visual hierarchy</p><p class="lede">Six mobile detail screens presenting key art, title, metadata and actions in a clear, calm hierarchy — across drama, thriller and variety.</p><dl class="facts"><div class="fact"><dt>Role</dt><dd>UI Designer — visual hierarchy, screen design, key-art integration and device mockups.</dd></div><div class="fact"><dt>Challenge</dt><dd>Full-bleed key art is expressive but unpredictable. The interface had to stay legible and consistent over different titles, faces and palettes without flattening each show’s mood.</dd></div><div class="fact"><dt>Approach</dt><dd>A dark gradient scrim and a fixed type scale. Title, year and rating sit directly below the key visual; a three-action row, synopsis and cast are anchored in the same place across all six screens.</dd></div><div class="fact"><dt>Outcome</dt><dd>Six content detail screens (drama &amp; variety) · Dark-theme mobile UI system · Device hero mockup and screen grid.</dd></div></dl><p class="tools">Tools — Figma · Photoshop</p></div><figure class="fig "><button class="zoom" type="button" data-zoom="assets/ott-phone-hero.png" data-cap="Device mockup — a drama detail screen with full-bleed key art and anchored actions." aria-label="Enlarge image: Device mockup — a drama detail screen with full-bleed key art and anchored actions."><img src="assets/ott-phone-hero.png" alt="Device mockup — a drama detail screen with full-bleed key art and anchored actions." width="2000" height="1958" loading="lazy" decoding="async"></button><figcaption><b>Fig.</b>Device mockup — a drama detail screen with full-bleed key art and anchored actions.</figcaption></figure></div><div class="plate"><div class="pl-head"><span>Screens &amp; Visual System</span><span class="w">Work 01 / 01</span></div><p class="kicker">Gradient scrim and fixed type scale — the same calm hierarchy over six very different posters.</p><div class="figs g4 ott"><figure class="fig "><button class="zoom" type="button" data-zoom="assets/ott-screen-1.jpg" data-cap="A · The Whirlwind — 2024 — Courtroom drama — full-bleed key art with title, year and 15+ rating anchored directly below." aria-label="Enlarge image: A · The Whirlwind — 2024 — Courtroom drama — full-bleed key art with title, year and 15+ rating anchored directly below."><img src="assets/ott-screen-1.jpg" alt="Courtroom drama — full-bleed key art with title, year and 15+ rating anchored directly below." width="780" height="1698" loading="lazy" decoding="async"></button><figcaption><span class="lab">A · The Whirlwind — 2024</span><b>Fig.</b>Courtroom drama — full-bleed key art with title, year and 15+ rating anchored directly below.</figcaption></figure><figure class="fig "><button class="zoom" type="button" data-zoom="assets/ott-screen-2.jpg" data-cap="B · Good Partner — 2024 — Office drama — the same type scale and action row over a brighter poster." aria-label="Enlarge image: B · Good Partner — 2024 — Office drama — the same type scale and action row over a brighter poster."><img src="assets/ott-screen-2.jpg" alt="Office drama — the same type scale and action row over a brighter poster." width="780" height="1698" loading="lazy" decoding="async"></button><figcaption><span class="lab">B · Good Partner — 2024</span><b>Fig.</b>Office drama — the same type scale and action row over a brighter poster.</figcaption></figure><figure class="fig "><button class="zoom" type="button" data-zoom="assets/ott-screen-6.jpg" data-cap="F · Bitch X Rich — 2023 — School drama — the hierarchy holds across a cooler, cast-led palette." aria-label="Enlarge image: F · Bitch X Rich — 2023 — School drama — the hierarchy holds across a cooler, cast-led palette."><img src="assets/ott-screen-6.jpg" alt="School drama — the hierarchy holds across a cooler, cast-led palette." width="780" height="1688" loading="lazy" decoding="async"></button><figcaption><span class="lab">F · Bitch X Rich — 2023</span><b>Fig.</b>School drama — the hierarchy holds across a cooler, cast-led palette.</figcaption></figure><figure class="fig "><button class="zoom" type="button" data-zoom="assets/ott-grid.jpg" data-cap="Screen grid — six title variations sharing one hierarchy across genres and artwork." aria-label="Enlarge image: Screen grid — six title variations sharing one hierarchy across genres and artwork."><img src="assets/ott-grid.jpg" alt="Screen grid — six title variations sharing one hierarchy across genres and artwork." width="2412" height="3432" loading="lazy" decoding="async"></button><figcaption><b>Fig.</b>Screen grid — six title variations sharing one hierarchy across genres and artwork.</figcaption></figure></div><div class="notes n3"><div><div class="k">Hierarchy</div><p>Title, year and rating directly under the key visual; a three-action row, synopsis and cast in the same place across all six.</p></div><div><div class="k">Consistency</div><p>The scrim and type scale stay fixed over every poster palette.</p></div><div><div class="k">Scope</div><p>Drama · thriller · variety, six titles; a dark-theme mobile UI system.</p></div></div></div></section>
+<section class="project" id="organelle" aria-labelledby="organelle-t"><header class="ph"><div class="ph-l"><span class="no">05</span><span class="nm">ORGANELLE</span></div><div class="r">Brand Identity · Packaging Design · Cosmetics</div></header><div class="ov"><div class="ov-t"><h2 id="organelle-t">ORGANELLE</h2><p class="sub">Cosmetic brand renewal — logotype &amp; botanical packaging</p><p class="lede">A renewal of botanical skincare brand ORGANELLE. A minimal logotype and packaging system built on airy typography, hand-drawn botanicals and a low-ink, paper-first palette.</p><dl class="facts"><div class="fact"><dt>Role</dt><dd>Brand &amp; Packaging Designer — logotype design, brand key visual, packaging layout and print production.</dd></div><div class="fact"><dt>Challenge</dt><dd>Refresh the brand so it feels calm and modern without losing its botanical, skin-first character. The wordmark, key visual and retail carton had to read as one identity.</dd></div><div class="fact"><dt>Approach</dt><dd>A light, geometric custom wordmark with open letterforms. Warm beige and kraft, a fine double-line frame, a single deep-green dot and hand-drawn botanicals. Vertical brand typography on the carton side.</dd></div><div class="fact"><dt>Outcome</dt><dd>Renewed logotype &amp; brand mark · Brand key visual · “Blue Care Hydrating Essence” carton and mockup · Product typography and botanical system.</dd></div></dl><p class="tools">Tools — Photoshop · Illustrator · InDesign</p></div><figure class="fig "><button class="zoom" type="button" data-zoom="assets/organelle-kv.jpg" data-cap="Brand key visual — the new “organelle” wordmark over a three-panel portrait." aria-label="Enlarge image: Brand key visual — the new “organelle” wordmark over a three-panel portrait."><img src="assets/organelle-kv.jpg" alt="Brand key visual — the new “organelle” wordmark over a three-panel portrait." width="4000" height="2250" loading="lazy" decoding="async"></button><figcaption><b>Fig.</b>Brand key visual — the new “organelle” wordmark over a three-panel portrait.</figcaption></figure></div><div class="plate"><div class="pl-head"><span>Key Visual &amp; Packaging</span><span class="w">Work 01 / 01</span></div><p class="kicker">A light custom wordmark, one deep-green dot, hand-drawn botanicals on unbleached paper.</p><div class="figs g1"><figure class="fig "><button class="zoom" type="button" data-zoom="assets/organelle-packaging.jpg" data-cap="“Blue Care Hydrating Essence” carton — custom wordmark, botanical line drawing, deep-green dot." aria-label="Enlarge image: “Blue Care Hydrating Essence” carton — custom wordmark, botanical line drawing, deep-green dot."><img src="assets/organelle-packaging.jpg" alt="“Blue Care Hydrating Essence” carton — custom wordmark, botanical line drawing, deep-green dot." width="1978" height="1110" loading="lazy" decoding="async"></button><figcaption><b>Fig.</b>“Blue Care Hydrating Essence” carton — custom wordmark, botanical line drawing, deep-green dot.</figcaption></figure></div><div class="notes n4"><div><div class="k">Logotype</div><p>A light, geometric custom wordmark with open letterforms</p></div><div><div class="k">Palette</div><p>Warm beige and kraft, one deep-green dot</p></div><div><div class="k">System</div><p>Fine double-line frame and hand-drawn botanicals</p></div><div><div class="k">Application</div><p>Vertical brand typography on the carton side, product typography</p></div></div></div></section>
+<section class="project" id="dental" aria-labelledby="dental-t"><header class="ph"><div class="ph-l"><span class="no">06</span><span class="nm">365 SEOUL SOO DENTAL CLINIC</span></div><div class="r">Character Design · 3D Mascot · Print Collateral</div></header><div class="ov"><div class="ov-t"><h2 id="dental-t" class="long">365 SEOUL SOO DENTAL CLINIC</h2><p class="sub">‘Teunteuni’ — 3D character system &amp; patient care cards</p><p class="lede">“Teunteuni”, a bright, open-mouthed tooth mascot, and the “365 Tooth Guardians” who protect smiles from cavities. The characters bring the clinic’s warm, child-friendly tone to posters and post-treatment care cards.</p><dl class="facts"><div class="fact"><dt>Role</dt><dd>Character &amp; Print Designer — 3D character design, character lineup art direction, poster and print design.</dd></div><div class="fact"><dt>Challenge</dt><dd>Dental visits can feel daunting for young patients. The clinic needed a memorable mascot that makes treatment friendly, unites a preventive-care character family, and still prints cleanly.</dd></div><div class="fact"><dt>Approach</dt><dd>A rounded white tooth with a blue toothpaste wave, rosy cheeks and a wide smile. Five team members with distinct roles — shield, toothbrush crown, water spray, red mask and dental cap — extended into patient care cards.</dd></div><div class="fact"><dt>Outcome</dt><dd>Teunteuni 3D mascot · “365 Tooth Guardians” lineup · Character poster · Three post-treatment care cards (wisdom-tooth extraction, scaling, crown).</dd></div></dl><p class="tools">Tools — Photoshop · Illustrator · InDesign</p></div><figure class="fig "><button class="zoom" type="button" data-zoom="assets/dental-teunteuni.jpg?v=2" data-cap="Teunteuni — the 3D tooth mascot with cavity villains and stars on a soft pastel sky." aria-label="Enlarge image: Teunteuni — the 3D tooth mascot with cavity villains and stars on a soft pastel sky."><img src="assets/dental-teunteuni.jpg?v=2" alt="Teunteuni — the 3D tooth mascot with cavity villains and stars on a soft pastel sky." width="4000" height="2250" loading="lazy" decoding="async"></button><figcaption><b>Fig.</b>Teunteuni — the 3D tooth mascot with cavity villains and stars on a soft pastel sky.</figcaption></figure></div><div class="plate"><div class="pl-head"><span>Character &amp; Care Cards</span><span class="w">Work 01 / 01</span></div><p class="kicker">A character that turns after-care into care — a mascot system that makes dentistry feel friendlier.</p><div class="figs g2"><figure class="fig "><button class="zoom" type="button" data-zoom="assets/dental-cards.jpg?v=2" data-cap="Care cards — after wisdom-tooth extraction, scaling and crown treatment, for patients at home." aria-label="Enlarge image: Care cards — after wisdom-tooth extraction, scaling and crown treatment, for patients at home."><img src="assets/dental-cards.jpg?v=2" alt="Care cards — after wisdom-tooth extraction, scaling and crown treatment, for patients at home." width="4000" height="2318" loading="lazy" decoding="async"></button><figcaption><b>Fig.</b>Care cards — after wisdom-tooth extraction, scaling and crown treatment, for patients at home.</figcaption></figure><figure class="fig "><button class="zoom" type="button" data-zoom="assets/dental-card-detail.jpg?v=2" data-cap="Detail — Teunteuni holding a heart on the “After Wisdom-Tooth Extraction” card." aria-label="Enlarge image: Detail — Teunteuni holding a heart on the “After Wisdom-Tooth Extraction” card."><img src="assets/dental-card-detail.jpg?v=2" alt="Detail — Teunteuni holding a heart on the “After Wisdom-Tooth Extraction” card." width="1260" height="1194" loading="lazy" decoding="async"></button><figcaption><b>Fig.</b>Detail — Teunteuni holding a heart on the “After Wisdom-Tooth Extraction” card.</figcaption></figure></div><div class="figs g1 solo"><figure class="fig small"><button class="zoom" type="button" data-zoom="assets/dental-guardians.jpg?v=2" data-cap="“365 Tooth Guardians” — a five-member character lineup, each with a distinct role and prop." aria-label="Enlarge image: “365 Tooth Guardians” — a five-member character lineup, each with a distinct role and prop."><img src="assets/dental-guardians.jpg?v=2" alt="“365 Tooth Guardians” — a five-member character lineup, each with a distinct role and prop." width="450" height="283" loading="lazy" decoding="async"></button><figcaption><b>Fig.</b>“365 Tooth Guardians” — a five-member character lineup, each with a distinct role and prop.</figcaption></figure></div><div class="notes n3"><div><div class="k">Character</div><p>“Teunteuni” lead mascot and the five-member “365 Tooth Guardians”, each with a distinct role</p></div><div><div class="k">Print</div><p>Three post-treatment care cards — wisdom-tooth extraction, scaling, crown</p></div><div><div class="k">Tone</div><p>Pastel gradients and stars, a preventive, child-friendly voice</p></div></div></div></section>
+<section class="project" id="walkitpaw" aria-labelledby="walkitpaw-t"><header class="ph"><div class="ph-l"><span class="no">07</span><span class="nm">WALK IT PAW!</span></div><div class="r">Service Design · Mobile UI · Pitch Deck · 2022</div></header><div class="ov"><div class="ov-t"><h2 id="walkitpaw-t">WALK IT PAW!</h2><p class="sub">Location-based dog walking app &amp; pitch deck</p><p class="lede">An app that recommends walking routes, records each walk and helps owners in the same neighbourhood find each other. I designed the app UI, illustration system and a 16-slide investor pitch deck for PETICORN 2022.</p><dl class="facts"><div class="fact"><dt>Role</dt><dd>Service &amp; UI Designer (PETICORN 2022) — app UI concept, mascot and illustration styling, 16-slide investor pitch deck.</dd></div><div class="fact"><dt>Challenge</dt><dd>Streets hold small hazards nobody maps, and owners cannot see where other dogs walk. The app had to make a walk discoverable, trackable and social without adding another task to the owner’s day.</dd></div><div class="fact"><dt>Approach</dt><dd>Three layers — a route map, a live tracker (distance, steps, water, route) and a neighbourhood layer. One yellow key colour over flat illustration, with the problem-through-growth story told in 16 slides.</dd></div><div class="fact"><dt>Outcome</dt><dd>Seven app UI screens (sign-up, walk tracking, map, neighbourhood chat) · Illustration and mascot styling · 16-slide investor pitch deck.</dd></div></dl><p class="tools">Tools — Figma · Illustrator · Photoshop</p></div><figure class="fig "><button class="zoom" type="button" data-zoom="assets/walkitpaw-cover.jpg" data-cap="Cover — PETICORN 2022: a handwritten wordmark, one dog and one key colour." aria-label="Enlarge image: Cover — PETICORN 2022: a handwritten wordmark, one dog and one key colour."><img src="assets/walkitpaw-cover.jpg" alt="Cover — PETICORN 2022: a handwritten wordmark, one dog and one key colour." width="1800" height="908" loading="lazy" decoding="async"></button><figcaption><b>Fig.</b>Cover — PETICORN 2022: a handwritten wordmark, one dog and one key colour.</figcaption></figure></div><div class="plate"><div class="pl-head"><span>App &amp; Deck</span><span class="w">Work 01 / 01</span></div><p class="kicker">A walk map, a walk tracker and the neighbours to walk with — one yellow service.</p><div class="figs g2"><figure class="fig "><button class="zoom" type="button" data-zoom="assets/walkitpaw-app.jpg" data-cap="App UI — sign-up, daily walk record (distance, steps, water) and live route map." aria-label="Enlarge image: App UI — sign-up, daily walk record (distance, steps, water) and live route map."><img src="assets/walkitpaw-app.jpg" alt="App UI — sign-up, daily walk record (distance, steps, water) and live route map." width="1800" height="908" loading="lazy" decoding="async"></button><figcaption><b>Fig.</b>App UI — sign-up, daily walk record (distance, steps, water) and live route map.</figcaption></figure><figure class="fig "><button class="zoom" type="button" data-zoom="assets/walkitpaw-chat.jpg" data-cap="Neighbourhood chat — owners in the same district find walking companions." aria-label="Enlarge image: Neighbourhood chat — owners in the same district find walking companions."><img src="assets/walkitpaw-chat.jpg" alt="Neighbourhood chat — owners in the same district find walking companions." width="1300" height="1188" loading="lazy" decoding="async"></button><figcaption><b>Fig.</b>Neighbourhood chat — owners in the same district find walking companions.</figcaption></figure></div></div></section>
+<section class="project" id="tripdog" aria-labelledby="tripdog-t"><header class="ph"><div class="ph-l"><span class="no">08</span><span class="nm">TRIPDOG</span></div><div class="r">Service Design · UX Research · M.Des Thesis · 2024</div></header><div class="ov"><div class="ov-t"><h2 id="tripdog-t">TRIPDOG</h2><p class="sub">Pet air travel service design &amp; UX research</p><p class="lede">A master’s thesis on flying with a dog — a one-stop service designed so airline policies, quarantine procedures and crate logistics stop feeling like a maze.</p><dl class="facts"><div class="fact"><dt>Role</dt><dd>Service &amp; UX Researcher / Designer — M.Des thesis, Ewha Womans University (2024). Carried the work from research design through the second-round UI.</dd></div><div class="fact"><dt>Challenge</dt><dd>Fragmented airline policies, complex international quarantine and crate logistics create deep anxiety. Nowhere along the journey does one service speak to the owner as a whole.</dd></div><div class="fact"><dt>Approach</dt><dd>Double Diamond — 26 interviews synthesised into two personas and a journey map with emotion curves; a three-phase blueprint and 13-screen prototype tested with eight participants, then a second-round UI.</dd></div><div class="fact"><dt>Outcome</dt><dd>Personas · Journey map · Three-phase service blueprint · Crate cycle · 13-screen wireframes · Usability findings (n=8) · Second-round UI · Business model canvas.</dd></div></dl><p class="tools">Tools — Figma · Illustrator · Photoshop</p></div><figure class="fig "><button class="zoom" type="button" data-zoom="assets/tripdog-ux-mockup.jpg" data-cap="Mobile UI concept — “Tripdog, a world walked on four legs”: booking and pet passport screens." aria-label="Enlarge image: Mobile UI concept — “Tripdog, a world walked on four legs”: booking and pet passport screens."><img src="assets/tripdog-ux-mockup.jpg" alt="Mobile UI concept — “Tripdog, a world walked on four legs”: booking and pet passport screens." width="1100" height="1428" loading="lazy" decoding="async"></button><figcaption><b>Fig.</b>Mobile UI concept — “Tripdog, a world walked on four legs”: booking and pet passport screens.</figcaption></figure></div><div class="plate"><div class="pl-head"><span>UX Research Tools</span><span class="w">Work 01 / 03</span></div><p class="kicker">26 interviews → two personas → journey map. The canvases hold the service at their centre.</p><div class="figs g2"><figure class="fig "><button class="zoom" type="button" data-zoom="assets/tripdog-ux-persona.jpg" data-cap="Personas — a 47-year-old homemaker and a 34-year-old office worker: six behaviour axes, traits, pain points, goals." aria-label="Enlarge image: Personas — a 47-year-old homemaker and a 34-year-old office worker: six behaviour axes, traits, pain points, goals."><img src="assets/tripdog-ux-persona.jpg" alt="Personas — a 47-year-old homemaker and a 34-year-old office worker: six behaviour axes, traits, pain points, goals." width="964" height="1158" loading="lazy" decoding="async"></button><figcaption><b>Fig.</b>Personas — a 47-year-old homemaker and a 34-year-old office worker: six behaviour axes, traits, pain points, goals.</figcaption></figure><figure class="fig "><button class="zoom" type="button" data-zoom="assets/tripdog-ux-journey.jpg" data-cap="Journey map — document prep, trip prep, departure, with the emotion curve at each phase." aria-label="Enlarge image: Journey map — document prep, trip prep, departure, with the emotion curve at each phase."><img src="assets/tripdog-ux-journey.jpg" alt="Journey map — document prep, trip prep, departure, with the emotion curve at each phase." width="894" height="1172" loading="lazy" decoding="async"></button><figcaption><b>Fig.</b>Journey map — document prep, trip prep, departure, with the emotion curve at each phase.</figcaption></figure></div><div class="figs g1 solo"><figure class="fig "><button class="zoom" type="button" data-zoom="assets/tripdog-ux-bmc.jpg" data-cap="Business model canvas — partners, value propositions, channels, segments, cost and revenue." aria-label="Enlarge image: Business model canvas — partners, value propositions, channels, segments, cost and revenue."><img src="assets/tripdog-ux-bmc.jpg" alt="Business model canvas — partners, value propositions, channels, segments, cost and revenue." width="1800" height="977" loading="lazy" decoding="async"></button><figcaption><b>Fig.</b>Business model canvas — partners, value propositions, channels, segments, cost and revenue.</figcaption></figure></div><div class="notes n2"><div><div class="k">Discover</div><p>Survey and in-depth interviews, n=26, coded into behaviours, pains and goals.</p></div><div><div class="k">Define</div><p>Six behaviour axes per profile — planning, information, digital, companion, taste, care.</p></div></div></div><div class="plate"><div class="pl-head"><span>Service System</span><span class="w">Work 02 / 03</span></div><p class="kicker">One trip, three phases — and a crate that has to come back.</p><div class="figs g2"><figure class="fig "><button class="zoom" type="button" data-zoom="assets/tripdog-ux-blueprint.jpg" data-cap="Service blueprint — planning / travel / post-travel across user actions, front stage, back stage, support, physical evidence and channels." aria-label="Enlarge image: Service blueprint — planning / travel / post-travel across user actions, front stage, back stage, support, physical evidence and channels."><img src="assets/tripdog-ux-blueprint.jpg" alt="Service blueprint — planning / travel / post-travel across user actions, front stage, back stage, support, physical evidence and channels." width="1800" height="1073" loading="lazy" decoding="async"></button><figcaption><b>Fig.</b>Service blueprint — planning / travel / post-travel across user actions, front stage, back stage, support, physical evidence and channels.</figcaption></figure><figure class="fig "><button class="zoom" type="button" data-zoom="assets/tripdog-ux-crate.jpg" data-cap="Crate operation cycle — order, prepare, use, return. Sanitised between every hire." aria-label="Enlarge image: Crate operation cycle — order, prepare, use, return. Sanitised between every hire."><img src="assets/tripdog-ux-crate.jpg" alt="Crate operation cycle — order, prepare, use, return. Sanitised between every hire." width="1700" height="1128" loading="lazy" decoding="async"></button><figcaption><b>Fig.</b>Crate operation cycle — order, prepare, use, return. Sanitised between every hire.</figcaption></figure></div><div class="notes n4"><div><div class="k">Phases</div><p>Planning · Travel · Post-travel</p></div><div><div class="k">Rows</div><p>User actions · Front stage · Back stage · Support · Physical evidence · Channels</p></div><div><div class="k">Channels</div><p>Hospital, website, SNS, email, phone, in person, airport information desk, review</p></div><div><div class="k">Crate</div><p>Order → prepare → use → return, sanitised between hires</p></div></div></div><div class="plate"><div class="pl-head"><span>UI Iteration</span><span class="w">Work 03 / 03</span></div><p class="kicker">What usability testing with four experts and four end-users changed in the second-round UI.</p><div class="figs g2"><figure class="fig "><button class="zoom" type="button" data-zoom="assets/tripdog-ux-wireframes.jpg" data-cap="First-round wireframes — 13 screens: login, home, booking, payment &amp; confirmation, flight, quarantine, crate." aria-label="Enlarge image: First-round wireframes — 13 screens: login, home, booking, payment &amp; confirmation, flight, quarantine, crate."><img src="assets/tripdog-ux-wireframes.jpg" alt="First-round wireframes — 13 screens: login, home, booking, payment &amp; confirmation, flight, quarantine, crate." width="1800" height="1163" loading="lazy" decoding="async"></button><figcaption><b>Fig.</b>First-round wireframes — 13 screens: login, home, booking, payment &amp; confirmation, flight, quarantine, crate.</figcaption></figure><figure class="fig "><button class="zoom" type="button" data-zoom="assets/tripdog-ux-iterated-ui.jpg" data-cap="Second-round UI — feedback-driven screens: softer tone, multilingual, service guide, pet-photo home, community." aria-label="Enlarge image: Second-round UI — feedback-driven screens: softer tone, multilingual, service guide, pet-photo home, community."><img src="assets/tripdog-ux-iterated-ui.jpg" alt="Second-round UI — feedback-driven screens: softer tone, multilingual, service guide, pet-photo home, community." width="1800" height="1217" loading="lazy" decoding="async"></button><figcaption><b>Fig.</b>Second-round UI — feedback-driven screens: softer tone, multilingual, service guide, pet-photo home, community.</figcaption></figure></div><div class="notes n4"><div><div class="k">Tone &amp; language</div><p>A softer, friendlier tone · Multilingual support · Service list and guide up front</p></div><div><div class="k">Structure</div><p>Clear categories · Add-ons such as pet sitting and animal hospitals · Each function’s purpose on screen</p></div><div><div class="k">Personalisation</div><p>Home built around the pet’s photo · Booking–quarantine–crate as one continuous path</p></div><div><div class="k">Community</div><p>Community board · Add friends and share trip records · Real-time chat</p></div></div></div></section>
+<section class="block" id="experience" aria-labelledby="exp-t"><div class="blk-top"><span>Curriculum</span><span>2019—2026</span></div><h2 class="blk-title" id="exp-t">Experience &amp; Intellectual Property</h2><div class="exp-grid"><div class="roles"><div class="role"><div class="yr">2026</div><div><div class="org">Maison Ferment</div><div class="ttl">CDO</div><ul><li>Directed brand identity, packaging architecture, key visuals and e-commerce product pages for the “Modern K” F&amp;B wellness line.</li><li>Led creative direction and spatial booth design for the Korea Expo France exhibition, alongside retail POP displays and sample kits.</li></ul><div class="sc">Brand identity · Packaging · Art direction · Exhibition booth</div></div></div><div class="role"><div class="yr">2024 — Present</div><div><div class="org">TRIPDOG</div><div class="ttl">Planning, Development &amp; Service/UX Designer</div><ul><li>Planning and designing a one-stop pet air travel platform that integrates airline pet policies, quarantine paperwork, and carrier recommendation and rental with partner services.</li><li>Refining user journeys, service touchpoints and digital prototypes against pet-owner pain points and operational constraints.</li></ul><div class="sc">Service design · UX research · Platform planning · Prototyping</div></div></div><div class="role"><div class="yr">2019 — 2023</div><div><div class="org">Design Loft</div><div class="ttl">Founder &amp; Designer</div><ul><li>Brand systems, editorial, packaging, character design and UX for corporate and startup clients including Swiss Re, DAM.O and Organelle.</li><li>Print advertising and multilingual ESG brochures for Swiss Re; brand consulting for Korean heritage brand DAM.O.</li></ul><div class="sc">Client projects · Brand consulting · Editorial · Packaging</div></div></div><div class="role"><div class="yr">2022</div><div><div class="org">Korea Copyright Commission</div><div class="ttl">Character IP Registration</div><ul><li>Two original character designs registered as copyright works — C-2022-013385, C-2022-013074.</li></ul><div class="sc">Character design · Original IP · Copyright</div></div></div></div><aside class="exp-side"><div class="cap">Education</div><div class="edu"><div class="dg">M.Des in Service Design</div><div class="sc">Ewha Womans University · Graduate School of Design · Graduated Feb 2025</div><p>A master’s thesis applying Double Diamond and Human-Centered Design — 26 in-depth interviews, service blueprint, and usability validation with 8 participants.</p></div><div class="edu"><div class="dg">B.A. in Marketing</div><div class="sc">Anglia Ruskin University · UK</div><p>A marketing foundation connecting service design decisions to business models, positioning and brand value.</p></div><div class="skills"><div><div class="k">Research</div><p>User interviews · Qualitative research · Usability testing · Personas · Customer journey mapping</p></div><div><div class="k">Service Design</div><p>Service blueprinting · Double Diamond · Human-Centered Design · Design critique</p></div><div><div class="k">Design &amp; Tools</div><p>Figma · Illustrator · Photoshop · InDesign · Premiere Pro · Editorial · Character design</p></div><div><div class="k">Languages</div><p>Korean — Native · English — Professional working proficiency (UK degree)</p></div></div></aside></div></section>
+<section class="contact" id="contact" aria-labelledby="ct-t"><div class="ct-kick">Contact — Let’s talk</div><h2 class="ct-title" id="ct-t">Together, something<br>that works for people.</h2><div class="ct-grid"><div><a class="ct-mail" href="mailto:kim.nayoung.esther@gmail.com">kim.nayoung.esther@gmail.com</a><p class="ct-note">New roles, projects and collaborations are always welcome. Detailed project documentation and process records are available on request.</p><br><a class="ct-pdf" href="./assets/Nayoung_Kim_Portfolio_2026.pdf" download>Portfolio PDF — 23 pages · 2026 edition ↓</a></div><div class="ct-rows"><div class="row"><span class="k">LinkedIn</span><a href="https://www.linkedin.com/in/%EB%82%98%EC%98%81-%EA%B9%80-a2673b289/" target="_blank" rel="noopener">linkedin.com/in/나영-김-a2673b289 ↗</a></div><div class="row"><span class="k">ORCID</span><a href="https://orcid.org/0009-0009-4327-3424" target="_blank" rel="noopener">0009-0009-4327-3424 ↗</a></div><div class="row"><span class="k">Based</span><span class="val">South Korea · Open to remote worldwide</span></div><div class="row"><span class="k">Available</span><span class="val">Remote &amp; freelance projects · 2027</span></div></div></div><div class="caps"><div class="cap" style="font-size:8.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--faint);">Capabilities — What I bring to a team</div><div class="caps-grid"><div><div class="k">Service Design</div><p>Double Diamond · Service blueprint · Customer journey map · Business model design · Design critique</p></div><div><div class="k">UX Research</div><p>In-depth interviews · Qualitative research · Usability testing · Personas · Evidence-based synthesis</p></div><div><div class="k">Brand &amp; Editorial</div><p>Brand &amp; packaging systems · Editorial design · Character design · Data visualization · Multilingual print</p></div><div><div class="k">Digital Product</div><p>Figma · UI/UX · Rapid prototyping (HTML/CSS/JS) · AI-assisted services · 0→1 product thinking</p></div></div></div><div class="ct-bottom"><span>“Grounded in how people actually behave — and built to ship.”</span><span class="r">© 2026 Nayoung Kim · <a href="#top">Back to top ↑</a></span></div></section>
 </div>
-
-<!-- ============================ INDEX ============================ -->
-<section class="index wrap" id="work">
-  <div class="section-head">
-    <span class="mono">(Index) — Selected Work</span>
-    <span class="mono">08 Projects · 2019—2026</span>
-  </div>
-  <h2 class="index-title" data-reveal>Selected work, <span class="serif">in detail.</span></h2>
-
-  <div class="index-list">
-    <a class="index-row" href="#swissre">
-      <span class="no">01</span>
-      <span class="name">SWISS RE <span class="serif">— Corporate &amp; ESG Communications</span></span>
-      <span class="disc">Editorial · ESG Reporting · Data Visualization</span>
-      <span class="yr">2019—2023</span>
-      <span class="arw" aria-hidden="true">↗</span>
-    </a>
-    <a class="index-row" href="#dodam">
-      <span class="no">02</span>
-      <span class="name">DODAM <span class="serif">— Parent–Teacher Communication</span></span>
-      <span class="disc">Service Design · UI/UX · EdTech</span>
-      <span class="yr">2023</span>
-      <span class="arw" aria-hidden="true">↗</span>
-    </a>
-    <a class="index-row" href="#durumoa">
-      <span class="no">03</span>
-      <span class="name">DURU-MOA <span class="serif">— Team Collaboration &amp; Character</span></span>
-      <span class="disc">Web Design · UX/UI · Character IP</span>
-      <span class="yr">Selected Work</span>
-      <span class="arw" aria-hidden="true">↗</span>
-    </a>
-    <a class="index-row" href="#ott">
-      <span class="no">04</span>
-      <span class="name">OTT Mobile Detail UI <span class="serif">— Content Screens</span></span>
-      <span class="disc">UI Design · Visual Hierarchy · Mobile</span>
-      <span class="yr">Selected Work</span>
-      <span class="arw" aria-hidden="true">↗</span>
-    </a>
-    <a class="index-row" href="#organelle">
-      <span class="no">05</span>
-      <span class="name">ORGANELLE <span class="serif">— Brand Identity &amp; Packaging</span></span>
-      <span class="disc">Logotype · Botanical Packaging · Cosmetic Brand</span>
-      <span class="yr">Selected Work</span>
-      <span class="arw" aria-hidden="true">↗</span>
-    </a>
-    <a class="index-row" href="#dental">
-      <span class="no">06</span>
-      <span class="name">365 SEOUL SOO DENTAL CLINIC <span class="serif">— Teunteuni</span></span>
-      <span class="disc">3D Character Design · Mascot System · Print Collateral</span>
-      <span class="yr">Selected Work</span>
-      <span class="arw" aria-hidden="true">↗</span>
-    </a>
-    <a class="index-row" href="#walkitpaw">
-      <span class="no">07</span>
-      <span class="name">WALK IT PAW! <span class="serif">— Dog Walking App</span></span>
-      <span class="disc">Service Design · Mobile UI · Illustration · Pitch Deck</span>
-      <span class="yr">2022</span>
-      <span class="arw" aria-hidden="true">↗</span>
-    </a>
-    <a class="index-row" href="#tripdog">
-      <span class="no">08</span>
-      <span class="name">TRIPDOG <span class="serif">— Pet Air Travel Service</span></span>
-      <span class="disc">Service Design · UX Research · M.Des Thesis</span>
-      <span class="yr">2024</span>
-      <span class="arw" aria-hidden="true">↗</span>
-    </a>
-  </div>
-</section>
-
-<!-- ============================================================
-     PROJECT 01 — SWISS RE
-     ============================================================ -->
-<section class="project wrap" id="swissre">
-  <header class="project-head" data-reveal>
-    <div class="p-no">01</div>
-    <div>
-      <p class="mono p-kicker">01 — Editorial · ESG Communications · Data Visualization · 2019—2023</p>
-      <h2 class="p-title">SWISS RE<span class="serif">Corporate &amp; ESG communications system</span></h2>
-      <p class="p-lede">Corporate introduction and ESG communication design for Swiss Re — a multilingual brochure and presentation system that turns complex global risk and sustainability data into clear, confident editorial pages.</p>
-      <div class="p-meta">
-        <span class="tag">Editorial Design</span>
-        <span class="tag">ESG Reporting</span>
-        <span class="tag">Infographics</span>
-        <span class="tag">Multilingual</span>
-        <span class="tag">Print &amp; Deck</span>
-      </div>
-    </div>
-  </header>
-
-  <div class="case-grid" data-reveal>
-    <div class="case-cell c-role">
-      <h3><span class="idx">A</span> Role</h3>
-      <p>Designer at Design Loft (client: Swiss Re). Responsible for editorial layout, infographic systems, art direction and production across brochure and presentation formats.</p>
-    </div>
-    <div class="case-cell c-challenge">
-      <h3><span class="idx">B</span> Challenge</h3>
-      <p>Translate Swiss Re’s global ESG narrative — risk transfer, climate resilience, risk insights and the group’s 1990–2021 growth story — into a coherent visual language that works in print and on screen, and travels cleanly across language editions.</p>
-    </div>
-    <div class="case-cell c-approach">
-      <h3><span class="idx">C</span> Approach &amp; Process</h3>
-      <p>Built a flexible editorial grid and a restrained palette drawn from Swiss Re’s brand green and slate. Treated data as the hero — stepped timeline charts, circular risk diagrams and icon-led pillars — paired with architectural photography and generous white space. Layouts were reflowed for each language edition.</p>
-    </div>
-    <div class="case-cell c-outcome">
-      <h3><span class="idx">D</span> Outcome &amp; Deliverables</h3>
-      <p>Multilingual ESG brochure series · Corporate introduction decks · Infographic spreads and data visualizations · Print advertisements and seminar branding for Swiss Re.</p>
-    </div>
-    <div class="case-cell c-tools tools">
-      <h3><span class="idx">E</span> Tools</h3>
-      <p>Adobe InDesign · Illustrator · Photoshop</p>
-    </div>
-  </div>
-
-  <div class="gallery">
-    <figure data-reveal>
-      <div class="shot zoom" data-zoom="assets/swissre-isometric.jpg" data-cap="Swiss Re ESG brochure system — isometric overview of covers and interior spreads: 'Transforming Tomorrow Together', 'Advancing Our Ambition' and pillar spreads.">
-        <img src="assets/swissre-isometric.jpg" alt="Isometric overview of Swiss Re ESG brochure spreads" width="4000" height="2252" loading="lazy">
-        <span class="zoom-chip" aria-hidden="true">+</span>
-      </div>
-      <figcaption class="cap"><span class="n">Fig. 01</span><span>ESG brochure system — isometric overview of covers and interior spreads.</span></figcaption>
-    </figure>
-
-    <div class="g-pair wide-left">
-      <figure data-reveal>
-        <div class="shot zoom" data-zoom="assets/swissre-brochure.jpg" data-cap="Flat lay — cover, 'Transforming Tomorrow Together' spread and the 1990–2021 growth timeline.">
-          <img src="assets/swissre-brochure.jpg" alt="Flat lay of Swiss Re brochure covers and spreads" width="4000" height="2252" loading="lazy">
-          <span class="zoom-chip" aria-hidden="true">+</span>
-        </div>
-        <figcaption class="cap"><span class="n">Fig. 02</span><span>Flat lay — cover, “Transforming Tomorrow Together” spread and the 1990–2021 growth timeline.</span></figcaption>
-      </figure>
-      <figure data-reveal>
-        <div class="shot zoom" data-zoom="assets/swissre-detail.jpg" data-cap="Detail — the circular 'Risk Partnership / Risk Insights / Risk Transfer' framework and pillar system.">
-          <img src="assets/swissre-detail.jpg" alt="Detail of Swiss Re brochure spread showing risk framework diagram" width="1520" height="1442" loading="lazy">
-          <span class="zoom-chip" aria-hidden="true">+</span>
-        </div>
-        <figcaption class="cap"><span class="n">Fig. 03</span><span>Detail — circular risk framework and the four-pillar architecture.</span></figcaption>
-      </figure>
-    </div>
-
-    <figure data-reveal>
-      <div class="shot zoom" data-zoom="assets/swissre-printad-sheet.jpg" data-cap="Published page — 보험신보 (The Insurance Times), 24 April 2023: the ad as it ran in paper, with two further visual routes — risk partnership (climbing) and precision (a dart on a blueprint).">
-        <img src="assets/swissre-printad-sheet.jpg" alt="Swiss Re newspaper ad as published in The Insurance Times with two further creative routes" width="1920" height="1080" loading="lazy">
-        <span class="zoom-chip" aria-hidden="true">+</span>
-      </div>
-      <figcaption class="cap"><span class="n">Fig. 04</span><span>Published page — 보험신보, 24 April 2023: the ad in paper, plus two further visual routes.</span></figcaption>
-    </figure>
-
-    <div class="g-pair wide-left">
-      <figure data-reveal>
-        <div class="shot zoom" data-zoom="assets/swissre-printad-banner.jpg" data-cap="Full-width ad — Alpine terrain carrying the risk map: emerging risks, regulatory change, competition, macro-economic environment.">
-          <img src="assets/swissre-printad-banner.jpg" alt="Swiss Re full-width print ad with Alpine risk map" width="2000" height="946" loading="lazy">
-          <span class="zoom-chip" aria-hidden="true">+</span>
-        </div>
-        <figcaption class="cap"><span class="n">Fig. 05</span><span>Full-width ad — Alpine terrain carrying the risk map, closing on “Together, we win in Life”.</span></figcaption>
-      </figure>
-      <div class="note-card" data-reveal>
-        <div class="q">리스크를 “Re” 디자인하다 — <em>risk re-read</em> through Swiss Re’s own prefix.</div>
-        <div class="facts">
-          <div><b>2023</b><span>보험신보 · 24 Apr</span></div>
-          <div><b>03</b><span>Visual routes</span></div>
-          <div><b>02</b><span>Ad formats</span></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============================================================
-     PROJECT 02 — DODAM
-     ============================================================ -->
-<section class="project wrap" id="dodam">
-  <header class="project-head" data-reveal>
-    <div class="p-no">02</div>
-    <div>
-      <p class="mono p-kicker">02 — Service Design · UI/UX · EdTech · 2023</p>
-      <h2 class="p-title">DODAM<span class="serif">Parent–teacher communication platform &amp; AI helper</span></h2>
-      <p class="p-lede">A service concept and interface proposal for a parent–teacher communication platform, designed to make everyday school conversations warmer and clearer. The proposal pairs a web workspace with an AI helper that drafts messages for teachers and keeps parents informed.</p>
-      <div class="p-meta">
-        <span class="tag">Service Concept</span>
-        <span class="tag">UI/UX</span>
-        <span class="tag">AI Assistant</span>
-        <span class="tag">EdTech</span>
-        <span class="tag">Proposal Deck</span>
-      </div>
-    </div>
-  </header>
-
-  <div class="case-grid" data-reveal>
-    <div class="case-cell c-role">
-      <h3><span class="idx">A</span> Role</h3>
-      <p>Service &amp; UI Designer — concept development, interface design, visual system and proposal deck.</p>
-    </div>
-    <div class="case-cell c-challenge">
-      <h3><span class="idx">B</span> Challenge</h3>
-      <p>Teachers spend hours repeating questions and writing notices, while parents receive fragmented updates and hesitate to reach out. The platform had to lower the effort of communicating without making the relationship feel automated or cold.</p>
-    </div>
-    <div class="case-cell c-approach">
-      <h3><span class="idx">C</span> Approach &amp; Process</h3>
-      <p>Framed the service around one value — “communication with care” — then mapped teacher and parent touchpoints into an AI helper workspace and a companion mobile app. Designed dashboard, message and calendar views, set the blue-and-white visual identity, and presented the concept in a structured proposal deck.</p>
-    </div>
-    <div class="case-cell c-outcome">
-      <h3><span class="idx">D</span> Outcome &amp; Deliverables</h3>
-      <p>Service concept &amp; proposal deck · AI helper web workspace UI · Companion mobile app UI (“Healing Talk”) · Interface components and visual system.</p>
-    </div>
-    <div class="case-cell c-tools tools">
-      <h3><span class="idx">E</span> Tools</h3>
-      <p>Figma · Adobe Photoshop · Illustrator · InDesign</p>
-    </div>
-  </div>
-
-  <div class="gallery">
-    <figure data-reveal>
-      <div class="shot zoom" data-zoom="assets/dodam-isometric.jpg" data-cap="DODAM proposal visual — isometric overview of the service, AI helper web workspace and companion app.">
-        <img src="assets/dodam-isometric.jpg" alt="Isometric proposal visual for DODAM parent-teacher communication service" width="4000" height="2394" loading="lazy">
-        <span class="zoom-chip" aria-hidden="true">+</span>
-      </div>
-      <figcaption class="cap"><span class="n">Fig. 01</span><span>Proposal visual — isometric overview of the DODAM service, AI helper web workspace and companion app.</span></figcaption>
-    </figure>
-
-    <div class="g-pair wide-left">
-      <figure data-reveal>
-        <div class="shot zoom" data-zoom="assets/dodam-web.jpg" data-cap="Interface boards — AI helper web screen, mobile app mockups and analytics dashboard.">
-          <img src="assets/dodam-web.jpg" alt="DODAM interface boards with web dashboard, mobile app and messaging UI" width="4000" height="2252" loading="lazy">
-          <span class="zoom-chip" aria-hidden="true">+</span>
-        </div>
-        <figcaption class="cap"><span class="n">Fig. 02</span><span>Interface boards — AI helper web screen, mobile app mockups and analytics dashboard.</span></figcaption>
-      </figure>
-      <figure data-reveal>
-        <div class="shot zoom" data-zoom="assets/dodam-detail.jpg" data-cap="Detail — 'Communication with care' key visual and AI helper UI modules.">
-          <img src="assets/dodam-detail.jpg" alt="Close-up of DODAM AI helper interface and key visual" width="2320" height="1700" loading="lazy">
-          <span class="zoom-chip" aria-hidden="true">+</span>
-        </div>
-        <figcaption class="cap"><span class="n">Fig. 03</span><span>Detail — “communication with care” key visual and AI helper modules.</span></figcaption>
-      </figure>
-    </div>
-  </div>
-</section>
-
-<!-- ============================================================
-     PROJECT 03 — DURU-MOA
-     ============================================================ -->
-<section class="project wrap" id="durumoa">
-  <header class="project-head" data-reveal>
-    <div class="p-no">03</div>
-    <div>
-      <p class="mono p-kicker">03 — Web Design · UX/UI · Character Design</p>
-      <h2 class="p-title">DURU-MOA<span class="serif">Internal team collaboration platform &amp; character</span></h2>
-      <p class="p-lede">A warm, optimistic web platform that helps colleagues connect through Coffee Chats, Mentoring and Fun Time. I designed the end-to-end site — from structure and brand voice to the session listing and application flow — and created the Duru character to give the service a friendly face.</p>
-      <div class="p-meta">
-        <span class="tag">Web Design</span>
-        <span class="tag">Culture Platform</span>
-        <span class="tag">Character Design</span>
-        <span class="tag">UI System</span>
-      </div>
-    </div>
-  </header>
-
-  <div class="case-grid" data-reveal>
-    <div class="case-cell c-role">
-      <h3><span class="idx">A</span> Role</h3>
-      <p>Web &amp; UX Designer · Character Designer — information architecture, UI design, visual identity and mascot design.</p>
-    </div>
-    <div class="case-cell c-challenge">
-      <h3><span class="idx">B</span> Challenge</h3>
-      <p>Internal collaboration programmes often exist on paper but feel formal or hard to join. The site had to make cross-team knowledge sharing feel approachable, easy to browse and genuinely fun — for junior employees, senior colleagues and leaders alike.</p>
-    </div>
-    <div class="case-cell c-approach">
-      <h3><span class="idx">C</span> Approach &amp; Process</h3>
-      <p>Structured the service around three programmes — Coffee Chat, Mentoring and Fun Time — with an honest, warm tone. Built the landing page, programme cards, mentor profiles with session times and one-tap application states, a story video section, and a character system used throughout as host and call-to-action.</p>
-    </div>
-    <div class="case-cell c-outcome">
-      <h3><span class="idx">D</span> Outcome &amp; Deliverables</h3>
-      <p>Landing page and programme pages · Mentor &amp; session listing UI · Application flow states · “Duru” mascot character and speech-bubble graphic system.</p>
-    </div>
-    <div class="case-cell c-tools tools">
-      <h3><span class="idx">E</span> Tools</h3>
-      <p>Figma · Adobe Photoshop · Illustrator · InDesign</p>
-    </div>
-  </div>
-
-  <div class="gallery">
-    <figure data-reveal>
-      <div class="browser longpage" style="max-width:1020px;">
-        <div class="bar"><i></i><i></i><i></i><span class="url">duru-moa — team collaboration platform</span></div>
-        <div class="screen zoom" data-zoom="assets/durumoa-01.jpg" data-cap="DURU-MOA — landing page with hero visual, brand statement, character band and programme introduction.">
-          <img src="assets/durumoa-01.jpg" alt="DURU-MOA website landing page design" width="2560" height="2255" loading="lazy">
-          <span class="zoom-chip" aria-hidden="true">+</span>
-        </div>
-      </div>
-      <figcaption class="cap"><span class="n">Fig. 01</span><span>DURU-MOA — landing page: hero visual, “함께 하자모아” character band and programme introduction.</span></figcaption>
-    </figure>
-
-    <div class="g-pair">
-      <figure data-reveal>
-        <div class="browser">
-          <div class="bar"><i></i><i></i><i></i><span class="url">duru-moa — programmes &amp; sessions</span></div>
-          <div class="screen zoom" data-zoom="assets/durumoa-02.jpg" data-cap="DURU-MOA — Coffee Chat, Mentoring & Fun Time cards with mentor profiles and session booking.">
-            <img src="assets/durumoa-02.jpg" alt="DURU-MOA programme cards and session listings" width="2560" height="2263" loading="lazy">
-            <span class="zoom-chip" aria-hidden="true">+</span>
-          </div>
-        </div>
-        <figcaption class="cap"><span class="n">Fig. 02</span><span>Programme cards — Coffee Chat, Mentoring &amp; Fun Time, mentor profiles and session booking.</span></figcaption>
-      </figure>
-      <figure data-reveal>
-        <div class="browser">
-          <div class="bar"><i></i><i></i><i></i><span class="url">duru-moa — session listing &amp; story</span></div>
-          <div class="screen zoom" data-zoom="assets/durumoa-03.jpg" data-cap="DURU-MOA — session listings with available time slots, application states and the story video section.">
-            <img src="assets/durumoa-03.jpg" alt="DURU-MOA session listings and story section" width="2560" height="2255" loading="lazy">
-            <span class="zoom-chip" aria-hidden="true">+</span>
-          </div>
-        </div>
-        <figcaption class="cap"><span class="n">Fig. 03</span><span>Session listing &amp; story section — profiles, available time slots, application states and the story video.</span></figcaption>
-      </figure>
-    </div>
-
-    <div class="g-pair">
-      <figure data-reveal>
-        <div class="shot zoom" data-zoom="assets/durumoa-character.jpg" data-cap="Duru character — speech-bubble motif '다같이 참여해~' introducing the yellow programme band.">
-          <img src="assets/durumoa-character.jpg" alt="Duru mascot character with speech bubble on yellow band" width="1024" height="496" loading="lazy">
-          <span class="zoom-chip" aria-hidden="true">+</span>
-        </div>
-        <figcaption class="cap"><span class="n">Fig. 04</span><span>Duru character — speech-bubble motif “다같이 참여해~” introducing the programme band.</span></figcaption>
-      </figure>
-
-      <div class="note-card" data-reveal style="min-height:0;">
-        <div class="q">Three programmes,<br><em>one warm invitation.</em></div>
-        <div class="facts">
-          <div><b>01</b><span>Coffee Chat</span></div>
-          <div><b>02</b><span>Mentoring</span></div>
-          <div><b>03</b><span>Fun Time</span></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============================================================
-     PROJECT 04 — OTT MOBILE DETAIL UI
-     ============================================================ -->
-<section class="project wrap" id="ott">
-  <header class="project-head" data-reveal>
-    <div class="p-no">04</div>
-    <div>
-      <p class="mono p-kicker">04 — UI Design · Visual Hierarchy · Mobile</p>
-      <h2 class="p-title">OTT Mobile Detail UI<span class="serif">Content detail screens &amp; visual hierarchy</span></h2>
-      <p class="p-lede">A set of six mobile content detail screens exploring how a streaming service can present key art, title, metadata and actions with a clear, calm hierarchy — across dramas, thrillers and variety shows.</p>
-      <div class="p-meta">
-        <span class="tag">OTT</span>
-        <span class="tag">Mobile UI</span>
-        <span class="tag">Visual Hierarchy</span>
-        <span class="tag">Dark UI</span>
-      </div>
-    </div>
-  </header>
-
-  <div class="case-grid" data-reveal>
-    <div class="case-cell c-role">
-      <h3><span class="idx">A</span> Role</h3>
-      <p>UI Designer — visual hierarchy, screen design, key-art integration and device mockups.</p>
-    </div>
-    <div class="case-cell c-challenge">
-      <h3><span class="idx">B</span> Challenge</h3>
-      <p>Full-bleed key art is expressive but unpredictable: titles, faces and colour palettes change from show to show. The interface needed to stay legible and consistent without flattening the mood of each artwork.</p>
-    </div>
-    <div class="case-cell c-approach">
-      <h3><span class="idx">C</span> Approach &amp; Process</h3>
-      <p>Placed a dark gradient scrim and a fixed type scale over each artwork. Title, year and age rating sit directly beneath the key visual; a consistent three-action row, synopsis and cast list align across all six screens, while the top-right playback cue stays in a predictable spot.</p>
-    </div>
-    <div class="case-cell c-outcome">
-      <h3><span class="idx">D</span> Outcome &amp; Deliverables</h3>
-      <p>Six content detail screens (drama &amp; variety) · Dark-theme mobile UI system · Device hero mockup and screen grid.</p>
-    </div>
-    <div class="case-cell c-tools tools">
-      <h3><span class="idx">E</span> Tools</h3>
-      <p>Figma · Adobe Photoshop</p>
-    </div>
-  </div>
-
-  <div class="gallery">
-    <div class="g-pair wide-left">
-      <figure data-reveal>
-        <div class="shot plain zoom" data-zoom="assets/ott-phone-hero.png" data-cap="OTT mobile detail UI — device mockup with drama detail screens and full-bleed key art.">
-          <img src="assets/ott-phone-hero.png" alt="OTT mobile detail screens in phone device mockups" width="2000" height="1958" loading="lazy">
-          <span class="zoom-chip" aria-hidden="true">+</span>
-        </div>
-        <figcaption class="cap"><span class="n">Fig. 01</span><span>Device mockup — drama detail screens with full-bleed key art and anchored actions.</span></figcaption>
-      </figure>
-
-      <figure data-reveal>
-        <div class="shot plain zoom" data-zoom="assets/ott-grid.jpg" data-cap="Screen grid — six variations demonstrating the same hierarchy across different genres and artwork.">
-          <img src="assets/ott-grid.jpg" alt="Six OTT mobile detail screen designs arranged in a grid" width="2412" height="3432" loading="lazy">
-          <span class="zoom-chip" aria-hidden="true">+</span>
-        </div>
-        <figcaption class="cap"><span class="n">Fig. 02</span><span>Screen grid — six variations with the same hierarchy across different genres and artwork.</span></figcaption>
-      </figure>
-    </div>
-
-    <div class="g-three">
-      <figure data-reveal>
-        <div class="shot zoom" data-zoom="assets/ott-screen-1.jpg" data-cap="Detail screen — '종이달' (2024, 15+): gradient scrim, title lock-up and action row.">
-          <img src="assets/ott-screen-1.jpg" alt="OTT detail screen for drama Paper Moon" width="780" height="1698" loading="lazy">
-          <span class="zoom-chip" aria-hidden="true">+</span>
-        </div>
-        <figcaption class="cap"><span class="n">A</span><span>종이달 — 2024 · 15+</span></figcaption>
-      </figure>
-      <figure data-reveal>
-        <div class="shot zoom" data-zoom="assets/ott-screen-2.jpg" data-cap="Detail screen — '굿파트너' (2024, 15+): key-art-led layout with metadata beneath.">
-          <img src="assets/ott-screen-2.jpg" alt="OTT detail screen for drama Good Partner" width="780" height="1698" loading="lazy">
-          <span class="zoom-chip" aria-hidden="true">+</span>
-        </div>
-        <figcaption class="cap"><span class="n">B</span><span>굿파트너 — 2024 · 15+</span></figcaption>
-      </figure>
-      <figure data-reveal>
-        <div class="shot zoom" data-zoom="assets/ott-screen-6.jpg" data-cap="Detail screen — '청담국제고등학교' (2023, 15+): same hierarchy over a bright, busy poster.">
-          <img src="assets/ott-screen-6.jpg" alt="OTT detail screen for drama Cheongdam International High School" width="780" height="1688" loading="lazy">
-          <span class="zoom-chip" aria-hidden="true">+</span>
-        </div>
-        <figcaption class="cap"><span class="n">C</span><span>청담국제고등학교 — 2023 · 15+</span></figcaption>
-      </figure>
-    </div>
-  </div>
-</section>
-
-
-<!-- ============================================================
-     PROJECT 05 — ORGANELLE
-     ============================================================ -->
-<section class="project wrap" id="organelle">
-  <header class="project-head" data-reveal>
-    <div class="p-no">05</div>
-    <div>
-      <p class="mono p-kicker">05 — Brand Identity · Packaging Design · Cosmetics</p>
-      <h2 class="p-title">ORGANELLE<span class="serif">Cosmetic brand renewal — logotype &amp; botanical packaging</span></h2>
-      <p class="p-lede">A brand renewal for Organelle, a botanical skincare line — a new minimalist logotype and a packaging system built around airy typography, hand-drawn botanicals and a low-ink, paper-first palette.</p>
-      <div class="p-meta">
-        <span class="tag">Brand Identity</span>
-        <span class="tag">Logotype</span>
-        <span class="tag">Packaging</span>
-        <span class="tag">Cosmetic</span>
-        <span class="tag">Botanical</span>
-      </div>
-    </div>
-  </header>
-
-  <div class="case-grid" data-reveal>
-    <div class="case-cell c-role">
-      <h3><span class="idx">A</span> Role</h3>
-      <p>Brand &amp; Packaging Designer — logotype design, brand key visual, packaging layout and production artwork.</p>
-    </div>
-    <div class="case-cell c-challenge">
-      <h3><span class="idx">B</span> Challenge</h3>
-      <p>Refresh a cosmetic brand so it feels calm, credible and modern without losing its botanical, skin-first character. The new identity had to hold together as a delicate wordmark, a brand key visual and a retail carton — and signal a cleaner, more sustainable product story at a glance.</p>
-    </div>
-    <div class="case-cell c-approach">
-      <h3><span class="idx">C</span> Approach &amp; Process</h3>
-      <p>Redrew the logotype as a light, geometric custom wordmark with distinctive open letterforms. Paired it with a warm beige and kraft material palette, a fine double-line frame, a single deep-green dot as the brand accent, and a hand-drawn botanical illustration. Applied the system to the “Blue Care Hydrating Essence” carton, with vertical brand typography on the side panel and a restrained information hierarchy on the front.</p>
-    </div>
-    <div class="case-cell c-outcome">
-      <h3><span class="idx">D</span> Outcome &amp; Deliverables</h3>
-      <p>Renewed logotype &amp; brand mark · Brand key visual · “Blue Care Hydrating Essence” outer carton &amp; packaging mockup · Product typography and botanical illustration system.</p>
-    </div>
-    <div class="case-cell c-tools tools">
-      <h3><span class="idx">E</span> Tools</h3>
-      <p>Adobe Photoshop · Illustrator · InDesign</p>
-    </div>
-  </div>
-
-  <div class="gallery">
-    <figure data-reveal>
-      <div class="shot zoom" data-zoom="assets/organelle-kv.jpg" data-cap="Organelle brand key visual — the new 'organelle' wordmark over a portrait triptych: calm, natural and human.">
-        <img src="assets/organelle-kv.jpg" alt="Organelle brand key visual with the new wordmark over a portrait triptych" width="1902" height="1071" loading="lazy">
-        <span class="zoom-chip" aria-hidden="true">+</span>
-      </div>
-      <figcaption class="cap"><span class="n">Fig. 01</span><span>Brand key visual — the new “organelle” wordmark over a portrait triptych: calm, natural and human.</span></figcaption>
-    </figure>
-
-    <div class="g-pair wide-left">
-      <figure data-reveal>
-        <div class="shot zoom" data-zoom="assets/organelle-packaging.jpg" data-cap="Packaging — 'Blue Care Hydrating Essence' carton with the custom wordmark, botanical line drawing and deep-green dot.">
-          <img src="assets/organelle-packaging.jpg" alt="Organelle Blue Care Hydrating Essence packaging box mockup" width="1978" height="1110" loading="lazy">
-          <span class="zoom-chip" aria-hidden="true">+</span>
-        </div>
-        <figcaption class="cap"><span class="n">Fig. 02</span><span>Packaging — “Blue Care Hydrating Essence” carton with the custom wordmark, botanical line drawing and deep-green dot.</span></figcaption>
-      </figure>
-      <div class="note-card" data-reveal>
-        <div class="q">A light custom wordmark, one deep-green dot, and hand-drawn botanicals on unbleached paper.</div>
-        <div class="facts">
-          <div><b>01</b><span>Custom logotype</span></div>
-          <div><b>02</b><span>Key visual</span></div>
-          <div><b>03</b><span>Carton system</span></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============================================================
-     PROJECT 06 — 365 SEOUL SOO DENTAL CLINIC (TEUNTEUNI)
-     ============================================================ -->
-<section class="project wrap" id="dental">
-  <header class="project-head" data-reveal>
-    <div class="p-no">06</div>
-    <div>
-      <p class="mono p-kicker">06 — Character Design · 3D Mascot System · Print Collateral</p>
-      <h2 class="p-title long">365 SEOUL SOO<br>DENTAL CLINIC<span class="serif">Teunteuni — original 3D character system &amp; patient care cards</span></h2>
-      <p class="p-lede">An original 3D character system for 365 Seoul Soo Dental Clinic — “Teunteuni”, a bright, open-mouthed tooth mascot, and the 365 Tooth Guardians who defend smiles from cavities. The characters carry the clinic’s warm, child-friendly tone across posters and post-treatment patient care cards.</p>
-      <div class="p-meta">
-        <span class="tag">Character Design</span>
-        <span class="tag">3D Mascot</span>
-        <span class="tag">Print Collateral</span>
-        <span class="tag">Healthcare</span>
-        <span class="tag">Illustration</span>
-      </div>
-    </div>
-  </header>
-
-  <div class="case-grid" data-reveal>
-    <div class="case-cell c-role">
-      <h3><span class="idx">A</span> Role</h3>
-      <p>Character &amp; Print Designer — 3D character design, character lineup art direction, poster and print collateral design.</p>
-    </div>
-    <div class="case-cell c-challenge">
-      <h3><span class="idx">B</span> Challenge</h3>
-      <p>Dental visits can feel intimidating, especially for young patients. The clinic needed a memorable, friendly mascot that could humanise treatment, unite a family of characters around preventive care, and still work cleanly in front-of-house print pieces.</p>
-    </div>
-    <div class="case-cell c-approach">
-      <h3><span class="idx">C</span> Approach &amp; Process</h3>
-      <p>Modelled “Teunteuni” as a rounded white tooth with a sweeping blue toothpaste hair wave, rosy cheeks and a wide smile. Built a supporting team — the 365 Tooth Guardians — with distinct roles and props such as a shield, toothbrush, water spray and dental mirror. Set the characters against soft pastel gradients and stars, then adapted them into illustrated after-care instruction cards.</p>
-    </div>
-    <div class="case-cell c-outcome">
-      <h3><span class="idx">D</span> Outcome &amp; Deliverables</h3>
-      <p>Teunteuni 3D mascot · “365 Tooth Guardians” character lineup · Character posters · Three post-treatment patient care cards (wisdom-tooth extraction, scaling, crown) with patient guidance.</p>
-    </div>
-    <div class="case-cell c-tools tools">
-      <h3><span class="idx">E</span> Tools</h3>
-      <p>Adobe Photoshop · Illustrator · InDesign</p>
-    </div>
-  </div>
-
-  <div class="gallery">
-    <figure data-reveal>
-      <div class="shot zoom" data-zoom="assets/dental-teunteuni.jpg?v=2" data-cap="Teunteuni — the original 3D tooth mascot, with cavity villains and stars on a soft pastel sky.">
-        <img src="assets/dental-teunteuni.jpg?v=2" alt="Teunteuni 3D dental mascot character poster" width="4000" height="2250" loading="lazy">
-        <span class="zoom-chip" aria-hidden="true">+</span>
-      </div>
-      <figcaption class="cap"><span class="n">Fig. 01</span><span>Teunteuni — the original 3D tooth mascot, with cavity villains and stars on a soft pastel sky.</span></figcaption>
-    </figure>
-
-    <div class="g-pair wide-right">
-      <figure data-reveal>
-        <div class="shot zoom" data-zoom="assets/dental-guardians.jpg?v=2" data-cap="365 Tooth Guardians — a five-member character lineup, each with a distinct role and prop.">
-          <img src="assets/dental-guardians.jpg?v=2" alt="365 Tooth Guardians 3D character lineup poster" width="450" height="283" loading="lazy">
-          <span class="zoom-chip" aria-hidden="true">+</span>
-        </div>
-        <figcaption class="cap"><span class="n">Fig. 02</span><span>“365 Tooth Guardians” — a five-member character lineup, each with a distinct role and prop.</span></figcaption>
-      </figure>
-      <figure data-reveal>
-        <div class="shot zoom" data-zoom="assets/dental-cards.jpg?v=2" data-cap="Post-treatment patient care cards — wisdom-tooth extraction, scaling and crown after-care.">
-          <img src="assets/dental-cards.jpg?v=2" alt="Post-treatment patient care instruction cards for dental clinic" width="4000" height="2318" loading="lazy">
-          <span class="zoom-chip" aria-hidden="true">+</span>
-        </div>
-        <figcaption class="cap"><span class="n">Fig. 03</span><span>Patient care cards — after wisdom-tooth extraction, scaling and crown treatment.</span></figcaption>
-      </figure>
-    </div>
-
-    <div class="g-pair wide-right">
-      <figure data-reveal>
-        <div class="shot zoom" data-zoom="assets/dental-card-detail.jpg?v=2" data-cap="Detail — '사랑니 발치 후 안내사항' (after wisdom-tooth extraction) card with Teunteuni holding a heart.">
-          <img src="assets/dental-card-detail.jpg?v=2" alt="Close-up of the wisdom tooth extraction after-care card" width="1260" height="1194" loading="lazy">
-          <span class="zoom-chip" aria-hidden="true">+</span>
-        </div>
-        <figcaption class="cap"><span class="n">Fig. 04</span><span>Detail — “사랑니 발치 후 안내사항” (after wisdom-tooth extraction) with Teunteuni holding a heart.</span></figcaption>
-      </figure>
-      <div class="note-card" data-reveal style="min-height:0;">
-        <div class="q">A friendlier dentistry —<br><em>characters that turn after-care into care.</em></div>
-        <div class="facts">
-          <div><b>01</b><span>Original 3D mascot — Teunteuni</span></div>
-          <div><b>05</b><span>Tooth Guardians in the lineup</span></div>
-          <div><b>03</b><span>Post-treatment care cards</span></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============================================================
-     PROJECT 07 — WALK IT PAW!
-     ============================================================ -->
-<section class="project wrap" id="walkitpaw">
-  <header class="project-head" data-reveal>
-    <div class="p-no">07</div>
-    <div>
-      <p class="mono p-kicker">07 — Service Design · Mobile UI · Pitch Deck · 2022</p>
-      <h2 class="p-title">WALK IT PAW!<span class="serif">Location-based dog walking app &amp; pitch deck</span></h2>
-      <p class="p-lede">A mobile service concept for dog owners: a walking-roadmap app that recommends routes, tracks the walk and lets owners in the same neighbourhood find each other. I designed the end-to-end app UI, the illustration system and the 16-slide investor deck for PETICORN 2022.</p>
-      <div class="p-meta">
-        <span class="tag">Service Design</span>
-        <span class="tag">Mobile UI</span>
-        <span class="tag">Illustration</span>
-        <span class="tag">Pitch Deck</span>
-        <span class="tag">Pet Tech</span>
-      </div>
-    </div>
-  </header>
-
-  <div class="case-grid" data-reveal>
-    <div class="case-cell c-role">
-      <h3><span class="idx">A</span> Role</h3>
-      <p>Service &amp; UI Designer (PETICORN 2022) — end-to-end mobile app UI concept, mascot/illustration styling and 16-slide investor pitch deck.</p>
-    </div>
-    <div class="case-cell c-challenge">
-      <h3><span class="idx">B</span> Challenge</h3>
-      <p>A walk is the best part of a dog owner’s day, and the street is full of small hazards — broken glass, cigarette butts, uncollected waste — that nobody maps. Owners also have no way of knowing which routes other dogs use, or who walks nearby. The app had to make a walk discoverable, trackable and social without adding another task to the owner’s day.</p>
-    </div>
-    <div class="case-cell c-approach">
-      <h3><span class="idx">C</span> Approach &amp; Process</h3>
-      <p>Started from the designer’s own dog and framed one mission: a walk should be as safe and as social as the owner wants it to be. Built three layers — a route map that rates streets for dog-friendliness, a live walk tracker (distance, steps, water intake, route), and a neighbourhood layer where owners in the same district see each other’s dogs and start a chat. One yellow key colour over flat illustration, a paw-and-dog-collage language, then problem, service, screens, mission and growth plan packaged into a 16-slide deck.</p>
-    </div>
-    <div class="case-cell c-outcome">
-      <h3><span class="idx">D</span> Outcome &amp; Deliverables</h3>
-      <p>Mobile app UI — sign-up, live walk tracking, route map, neighbourhood contact list &amp; chat · seven-screen UI set · illustration and mascot styling · 16-slide investor pitch deck with problem, service, mission and business plan (PETICORN 2022).</p>
-    </div>
-    <div class="case-cell c-tools tools">
-      <h3><span class="idx">E</span> Tools</h3>
-      <p>Figma · Adobe Illustrator · Photoshop</p>
-    </div>
-  </div>
-
-  <div class="gallery">
-    <figure data-reveal>
-      <div class="shot zoom" data-zoom="assets/walkitpaw-cover.jpg" data-cap="Cover — PETICORN 2022: a hand-written wordmark, one dog and one key colour.">
-        <img src="assets/walkitpaw-cover.jpg" alt="Walk It Paw! project cover with hand-written wordmark, dog and yellow ground" width="1800" height="908" loading="lazy">
-        <span class="zoom-chip" aria-hidden="true">+</span>
-      </div>
-      <figcaption class="cap"><span class="n">Fig. 01</span><span>Cover — PETICORN 2022: a hand-written wordmark, one dog and one key colour.</span></figcaption>
-    </figure>
-
-    <figure data-reveal>
-      <div class="shot zoom" data-zoom="assets/walkitpaw-app.jpg" data-cap="App UI — sign-up, daily walk tracking (distance, steps, water) and the live route map.">
-        <img src="assets/walkitpaw-app.jpg" alt="Walk It Paw! mobile app screens: sign-up, walk tracking and route map" width="1800" height="908" loading="lazy">
-        <span class="zoom-chip" aria-hidden="true">+</span>
-      </div>
-      <figcaption class="cap"><span class="n">Fig. 02</span><span>App UI — sign-up, daily walk tracking (distance, steps, water) and the live route map.</span></figcaption>
-    </figure>
-
-    <div class="g-pair wide-right">
-      <figure data-reveal>
-        <div class="shot zoom" data-zoom="assets/walkitpaw-chat.jpg" data-cap="Neighbourhood chat — owners in the same district find walking companions for their dogs.">
-          <img src="assets/walkitpaw-chat.jpg" alt="Neighbourhood contact list and chat screens" width="1300" height="1188" loading="lazy">
-          <span class="zoom-chip" aria-hidden="true">+</span>
-        </div>
-        <figcaption class="cap"><span class="n">Fig. 03</span><span>Neighbourhood chat — owners in the same district find walking companions.</span></figcaption>
-      </figure>
-      <div class="note-card" data-reveal>
-        <div class="q">A walk map, a walk tracker, and the neighbours to <em>walk with</em>.</div>
-        <div class="facts">
-          <div><b>07</b><span>App screens</span></div>
-          <div><b>16</b><span>Deck slides</span></div>
-          <div><b>03</b><span>Service layers</span></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============================================================
-     PROJECT 08 — TRIPDOG (M.DES THESIS)
-     ============================================================ -->
-<section class="project wrap" id="tripdog">
-  <header class="project-head" data-reveal>
-    <div class="p-no">08</div>
-    <div>
-      <p class="mono p-kicker">08 — Service Design · UX Research · M.Des Thesis · 2024</p>
-      <h2 class="p-title">TRIPDOG<span class="serif">Pet air travel service design &amp; UX research</span></h2>
-      <p class="p-lede">A master’s thesis on flying with a dog: how airline pet policies, quarantine rules and crate logistics could stop being a maze. Worked through a Double Diamond process — 26 interviews, two personas and a journey map, a service blueprint and crate cycle, 13-screen wireframes, usability testing with 8 participants, then a second-round UI and business model canvas built on their feedback.</p>
-      <div class="p-meta">
-        <span class="tag">Service Design</span>
-        <span class="tag">UX Research</span>
-        <span class="tag">Persona</span>
-        <span class="tag">User Journey Map</span>
-        <span class="tag">Service Blueprinting</span>
-        <span class="tag">Usability Testing</span>
-        <span class="tag">Business Model Canvas</span>
-      </div>
-    </div>
-  </header>
-
-  <div class="case-grid" data-reveal>
-    <div class="case-cell c-role">
-      <h3><span class="idx">A</span> Role</h3>
-      <p>Service &amp; UX Researcher / Designer — M.Des Thesis at Ewha Womans University (2024), from research design and synthesis to persona, journey map, blueprint, wireframes, usability testing and the iterated second-round UI.</p>
-    </div>
-    <div class="case-cell c-challenge">
-      <h3><span class="idx">B</span> Challenge</h3>
-      <p>Fragmented airline pet policies, complex international quarantine rules and crate logistics create high anxiety and drop-off for pet-owning air travellers. Nothing in the journey speaks to the owner as one service — the information is scattered across airline sites, vet clinics, quarantine offices and forums.</p>
-    </div>
-    <div class="case-cell c-approach">
-      <h3><span class="idx">C</span> Approach &amp; Process</h3>
-      <p>Double Diamond: survey &amp; in-depth research (n=26) synthesised into two personas and a user journey map with an emotion curve. Mapped a three-phase service blueprint (planning, travel, post-travel) across front stage, back stage, support, physical evidence and channels, plus a four-step airport crate operation cycle. Prototyped a 13-screen booking, quarantine and crate flow, tested it with 8 participants (4 experts, 4 end-users), then redesigned the UI around that feedback — softer tone, multilingual support, service guide, pet-photo home, community board and clearer categories — and framed the service as a business model canvas.</p>
-    </div>
-    <div class="case-cell c-outcome">
-      <h3><span class="idx">D</span> Outcome &amp; Deliverables</h3>
-      <p>Two personas · user journey map · three-phase service blueprint · crate operation cycle · 13-screen wireframe flow · usability findings (n=8) · second-round mobile UI · business model canvas · M.Des thesis.</p>
-    </div>
-    <div class="case-cell c-tools tools">
-      <h3><span class="idx">E</span> Tools</h3>
-      <p>Figma · Adobe Illustrator · Photoshop · User Research (n=26 / n=8) · Business Model Canvas</p>
-    </div>
-  </div>
-
-  <div class="gallery">
-    <div class="g-pair">
-      <figure data-reveal>
-        <div class="shot zoom plain" data-zoom="assets/tripdog-ux-persona.jpg" data-cap="Personas — two core pet-owner profiles mapped across six behaviour axes with traits, pain points and goals.">
-          <img src="assets/tripdog-ux-persona.jpg" alt="Two TRIPDOG personas with behaviour sliders, traits, pain points and goals" width="964" height="1158" loading="lazy">
-          <span class="zoom-chip" aria-hidden="true">+</span>
-        </div>
-        <figcaption class="cap"><span class="n">Fig. 01</span><span>Personas — two core pet-owner profiles (47-year-old homemaker, 34-year-old office worker) mapped across six behaviour axes with traits, pain points and goals.</span></figcaption>
-      </figure>
-      <figure data-reveal>
-        <div class="shot zoom plain" data-zoom="assets/tripdog-ux-journey.jpg" data-cap="User journey map — document prep, trip prep and departure across actions, images and thoughts, with an emotion curve that dips at paperwork and lifts after check-in.">
-          <img src="assets/tripdog-ux-journey.jpg" alt="TRIPDOG user journey map and emotion curve from document preparation to departure" width="894" height="1172" loading="lazy">
-          <span class="zoom-chip" aria-hidden="true">+</span>
-        </div>
-        <figcaption class="cap"><span class="n">Fig. 02</span><span>User journey map — document prep, trip prep and departure across actions, images and thoughts, with an emotion curve that dips at paperwork and lifts after check-in.</span></figcaption>
-      </figure>
-    </div>
-
-    <figure data-reveal>
-      <div class="shot zoom plain" data-zoom="assets/tripdog-ux-blueprint.jpg" data-cap="Service blueprint — Planning / Travel / Post-travel phases across user actions, front stage, back stage, support, physical evidence and channels.">
-        <img src="assets/tripdog-ux-blueprint.jpg" alt="Three-phase TRIPDOG service blueprint" width="1800" height="1073" loading="lazy">
-        <span class="zoom-chip" aria-hidden="true">+</span>
-      </div>
-      <figcaption class="cap"><span class="n">Fig. 03</span><span>Service blueprint — Planning / Travel / Post-travel phases across user actions, front stage, back stage, support, physical evidence and channels.</span></figcaption>
-    </figure>
-
-    <div class="g-pair">
-      <figure data-reveal>
-        <div class="shot zoom plain" data-zoom="assets/tripdog-ux-crate.jpg" data-cap="Crate operation cycle — order, prepare, use, return: how an airport travel crate is rented, sanitised and returned to the service provider.">
-          <img src="assets/tripdog-ux-crate.jpg" alt="Airport crate operation cycle diagram" width="1700" height="1128" loading="lazy">
-          <span class="zoom-chip" aria-hidden="true">+</span>
-        </div>
-        <figcaption class="cap"><span class="n">Fig. 04</span><span>Crate operation cycle — order, prepare, use, return: how an airport travel crate is rented, sanitised and returned to the service provider.</span></figcaption>
-      </figure>
-      <div class="note-card" data-reveal>
-        <div class="q">One trip, three phases — <em>and a crate that has to come back</em>.</div>
-        <div class="facts">
-          <div><b>26</b><span>Research participants</span></div>
-          <div><b>02</b><span>Core personas</span></div>
-          <div><b>08</b><span>Usability tests</span></div>
-        </div>
-      </div>
-    </div>
-
-    <figure data-reveal>
-      <div class="shot zoom plain" data-zoom="assets/tripdog-ux-wireframes.jpg" data-cap="1st wireframes — 13 screens: login, home, booking, payment and confirmation, then flight, quarantine and crate selection in one flow.">
-        <img src="assets/tripdog-ux-wireframes.jpg" alt="TRIPDOG wireframe flow across thirteen screens" width="1800" height="1163" loading="lazy">
-        <span class="zoom-chip" aria-hidden="true">+</span>
-      </div>
-      <figcaption class="cap"><span class="n">Fig. 05</span><span>1st wireframes — 13 screens from login and home to booking, payment, pet passport, quarantine and crate selection.</span></figcaption>
-    </figure>
-
-    <figure data-reveal>
-      <div class="shot zoom plain" data-zoom="assets/tripdog-ux-iterated-ui.jpg" data-cap="2nd UI — screen design reflecting user feedback: softer tone, multilingual support, service list and guide, pet-photo home, community board, real-time chat and clearer categories.">
-        <img src="assets/tripdog-ux-iterated-ui.jpg" alt="TRIPDOG second-round UI screens reflecting usability feedback" width="1800" height="1217" loading="lazy">
-        <span class="zoom-chip" aria-hidden="true">+</span>
-      </div>
-      <figcaption class="cap"><span class="n">Fig. 06</span><span>2nd UI — screen design reflecting user feedback (n=8): softer, friendlier tone, multilingual support, service guide, pet-photo home, community board, real-time chat and clearer categories.</span></figcaption>
-    </figure>
-
-    <figure data-reveal>
-      <div class="shot zoom plain" data-zoom="assets/tripdog-ux-bmc.jpg" data-cap="Business model canvas — key partners, activities, resources, value propositions, customer relationships, channels, segments, cost structure and revenue streams.">
-        <img src="assets/tripdog-ux-bmc.jpg" alt="TRIPDOG business model canvas" width="1800" height="977" loading="lazy">
-        <span class="zoom-chip" aria-hidden="true">+</span>
-      </div>
-      <figcaption class="cap"><span class="n">Fig. 07</span><span>Business model canvas — key partners, activities, resources, value propositions, customer relationships, channels, segments, cost structure and revenue streams.</span></figcaption>
-    </figure>
-
-    <div class="g-pair wide-right">
-      <figure data-reveal>
-        <div class="shot zoom plain" data-zoom="assets/tripdog-ux-mockup.jpg" data-cap="Mobile UI concept — '네발로 걷는 지구, 트립독' (a world walked on four paws): booking and pet-passport screens.">
-          <img src="assets/tripdog-ux-mockup.jpg" alt="TRIPDOG mobile UI concept with two iPhone mockups" width="1100" height="1428" loading="lazy">
-          <span class="zoom-chip" aria-hidden="true">+</span>
-        </div>
-        <figcaption class="cap"><span class="n">Fig. 08</span><span>Mobile UI concept — “네발로 걷는 지구, 트립독”: booking and pet-passport screens.</span></figcaption>
-      </figure>
-      <div class="note-card" data-reveal>
-        <div class="q">Mapped, prototyped, tested with <em>4 experts and 4 end-users</em> — then redesigned.</div>
-        <div class="facts">
-          <div><b>03</b><span>Blueprint phases</span></div>
-          <div><b>13</b><span>Screens wireframed</span></div>
-          <div><b>02</b><span>UI rounds — feedback-driven</span></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============================================================
-     EXPERIENCE & IP (DARK)
-     ============================================================ -->
-<section class="dark" id="experience">
-  <div class="wrap experience">
-    <div class="section-head">
-      <span class="mono">(CV) — Selected Experience &amp; IP</span>
-      <span class="mono">2019 — 2026</span>
-    </div>
-
-    <h2 class="exp-title" data-reveal>Experience &amp; <span class="serif">intellectual property.</span></h2>
-
-    <div class="exp-list">
-      <article class="exp-item" data-reveal>
-        <div class="yr">2026</div>
-        <div>
-          <div class="org">Maison Ferment</div>
-          <span class="role">Chief Design Officer (CDO)</span>
-        </div>
-        <div class="desc">
-          <p>Directed brand identity, packaging architecture, key visuals and e-commerce product pages for the “Modern K” F&amp;B wellness line. Led creative direction and spatial booth design for the Korea Expo France exhibition, alongside retail POP displays and sample kits.</p>
-          <div class="tags"><span class="tag">Brand Identity</span><span class="tag">Packaging</span><span class="tag">Art Direction</span><span class="tag">Exhibition Booth</span></div>
-        </div>
-      </article>
-
-      <article class="exp-item" data-reveal>
-        <div class="yr">2019 — 2023</div>
-        <div>
-          <div class="org">Design Loft</div>
-          <span class="role">Founder &amp; Designer</span>
-        </div>
-        <div class="desc">
-          <p>Ran an independent design practice delivering brand systems, editorial, packaging, character design and UX for corporate and startup clients including Swiss Re, DAM.O and Organelle.</p>
-          <p>Produced Swiss Re print ads, multilingual ESG brochures and seminar branding; led brand consulting for Korean heritage brand DAM.O.</p>
-          <div class="tags"><span class="tag">Client Work</span><span class="tag">Brand Consulting</span><span class="tag">Editorial</span><span class="tag">Packaging</span></div>
-        </div>
-      </article>
-
-      <article class="exp-item" data-reveal>
-        <div class="yr">2022</div>
-        <div>
-          <div class="org">Korea Copyright Commission</div>
-          <span class="role">Registered Character IPs</span>
-        </div>
-        <div class="desc">
-          <p>Two original character designs registered as copyright works — <span class="mono" style="letter-spacing:.04em;font-size:12px;">Reg. C-2022-013385</span> and <span class="mono" style="letter-spacing:.04em;font-size:12px;">Reg. C-2022-013074</span>.</p>
-          <div class="tags"><span class="tag">Character Design</span><span class="tag">Original IP</span><span class="tag">Copyright</span></div>
-        </div>
-      </article>
-    </div>
-
-    <div class="edu-grid">
-      <div class="edu-card" data-reveal>
-        <div class="deg">M.Des in Service Design</div>
-        <div class="school">Ewha Womans University · Graduate School of Design · Graduated Feb 2025</div>
-        <p style="margin:10px 0 0;color:#cfcec6;font-size:13.5px;line-height:1.6;">Master’s thesis applying Double Diamond &amp; Human-Centered Design — 26 in-depth interviews, service blueprints and 8-participant usability validation.</p>
-      </div>
-      <div class="edu-card" data-reveal>
-        <div class="deg">B.A. in Marketing</div>
-        <div class="school">Anglia Ruskin University · United Kingdom</div>
-        <p style="margin:10px 0 0;color:#cfcec6;font-size:13.5px;line-height:1.6;">Marketing foundation that connects service design decisions to business models, positioning and brand value.</p>
-      </div>
-    </div>
-
-    <div class="skill-grid">
-      <div class="skill" data-reveal>
-        <h4>Research</h4>
-        <p>User interviews · Qualitative research · Usability testing · Personas · Customer journey mapping</p>
-      </div>
-      <div class="skill" data-reveal>
-        <h4>Service Design</h4>
-        <p>Service blueprinting · Double Diamond · Human-centered design · Design critique · Business model design</p>
-      </div>
-      <div class="skill" data-reveal>
-        <h4>Design &amp; Tools</h4>
-        <p>Figma · Adobe Illustrator · Photoshop · InDesign · Premiere Pro · Brand &amp; packaging systems · Editorial · Character design</p>
-      </div>
-      <div class="skill" data-reveal>
-        <h4>Languages</h4>
-        <p>Korean — Native<br>English — Professional working proficiency (UK bachelor’s degree)</p>
-      </div>
-    </div>
-  </div>
-
-  <!-- CONTACT -->
-  <div class="wrap contact" id="contact">
-    <div class="section-head" style="border-top-color:var(--line-d);">
-      <span class="mono">(Contact) — Let’s talk</span>
-      <span class="mono">Open to Remote Worldwide</span>
-    </div>
-    <p class="mono contact-kicker">Have a role, a project or a question?</p>
-    <h2 class="contact-title" data-reveal>Let’s make something <span class="serif">that works for people.</span></h2>
-    <a class="contact-mail" href="mailto:kim.nayoung.esther@gmail.com">kim.nayoung.esther@gmail.com <span class="arr" aria-hidden="true">↗</span></a>
-
-    <div class="contact-grid">
-      <div class="contact-col">
-        <div class="k">Email</div>
-        <a href="mailto:kim.nayoung.esther@gmail.com">kim.nayoung.esther@gmail.com</a>
-        <a href="./assets/Nayoung_Kim_Portfolio_2026.pdf" download>Download portfolio PDF ↓</a>
-      </div>
-      <div class="contact-col">
-        <div class="k">LinkedIn</div>
-        <a href="https://www.linkedin.com/in/%EB%82%98%EC%98%81-%EA%B9%80-a2673b289/" target="_blank" rel="noopener">linkedin.com/in/나영-김-a2673b289 ↗</a>
-      </div>
-      <div class="contact-col">
-        <div class="k">ORCID</div>
-        <a href="https://orcid.org/0009-0009-4327-3424" target="_blank" rel="noopener">orcid.org/0009-0009-4327-3424 ↗</a>
-        <span>Based in South Korea</span>
-      </div>
-    </div>
-
-    <footer class="site-footer">
-      <span>© 2026 Nayoung Kim. All rights reserved.</span>
-      <span>Brand, Service &amp; UX Designer — Portfolio 2026</span>
-      <a href="#top" style="color:inherit;">Back to top ↑</a>
-    </footer>
-  </div>
-</section>
-
 </main>
-
-<!-- ============================ LIGHTBOX ============================ -->
-<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" aria-hidden="true">
-  <div class="lb-count" id="lb-count">01 / 01</div>
-  <button class="lb-btn lb-close" id="lb-close" aria-label="Close image viewer">Close ✕</button>
-  <button class="lb-nav lb-prev" id="lb-prev" aria-label="Previous image">←</button>
-  <button class="lb-nav lb-next" id="lb-next" aria-label="Next image">→</button>
-  <figure>
-    <img id="lb-img" src="" alt="">
-    <figcaption id="lb-cap"></figcaption>
-  </figure>
 </div>
-
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" aria-hidden="true"><div class="lb-top"><span id="lb-count">01 / 01</span><button id="lb-close" type="button" aria-label="Close image viewer">Close ✕</button></div><div class="lb-stage"><button class="lb-nav lb-prev" id="lb-prev" type="button" aria-label="Previous image">←</button><figure class="lb-fig"><img id="lb-img" src="" alt=""><figcaption id="lb-cap"></figcaption></figure><button class="lb-nav lb-next" id="lb-next" type="button" aria-label="Next image">→</button></div><div class="lb-foot">Click outside, Esc to close · ← → to browse</div></div>
 <script>
 (function(){
   'use strict';
-
-  /* ---------- Scroll reveal ---------- */
-  var revealEls = document.querySelectorAll('[data-reveal]');
-  if ('IntersectionObserver' in window) {
-    var io = new IntersectionObserver(function(entries){
-      entries.forEach(function(e){
-        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
-      });
-    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.06 });
-    revealEls.forEach(function(el){ io.observe(el); });
-  } else {
-    revealEls.forEach(function(el){ el.classList.add('in'); });
-  }
 
   /* ---------- Lightbox ---------- */
   var lb = document.getElementById('lightbox');
@@ -1359,21 +314,12 @@ body.lb-open{overflow:hidden;}
   var lbCount = document.getElementById('lb-count');
   var items = [];
   document.querySelectorAll('[data-zoom]').forEach(function(el){
-    var img = el.tagName === 'IMG' ? el : el.querySelector('img');
+    var img = el.querySelector('img');
     var cap = el.getAttribute('data-cap') || (img && img.alt) || '';
     var src = el.getAttribute('data-zoom') || (img && img.src) || '';
-    var itemIdx = items.push({ src: src, cap: cap, alt: img ? img.alt : cap }) - 1;
-    el.addEventListener('click', function(ev){
-      ev.preventDefault();
-      openAt(itemIdx);
-    });
-    el.addEventListener('keydown', function(ev){
-      if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); openAt(itemIdx); }
-    });
-    if (el.tagName !== 'IMG') { el.setAttribute('tabindex', '0'); el.setAttribute('role', 'button'); el.setAttribute('aria-label', 'Enlarge image: ' + cap); }
-    else { el.setAttribute('tabindex', '0'); el.setAttribute('role', 'button'); el.setAttribute('aria-label', 'Enlarge image: ' + cap); }
+    var idx = items.push({ src: src, cap: cap, alt: img ? img.alt : cap }) - 1;
+    el.addEventListener('click', function(ev){ ev.preventDefault(); openAt(idx); });
   });
-
   var current = 0;
   function pad(n){ return n < 10 ? '0' + n : '' + n; }
   function openAt(i){
@@ -1396,11 +342,12 @@ body.lb-open{overflow:hidden;}
     lbImg.removeAttribute('src');
   }
   function step(d){ openAt(current + d); }
-
   document.getElementById('lb-close').addEventListener('click', closeLb);
   document.getElementById('lb-prev').addEventListener('click', function(e){ e.stopPropagation(); step(-1); });
   document.getElementById('lb-next').addEventListener('click', function(e){ e.stopPropagation(); step(1); });
-  lb.addEventListener('click', function(e){ if (e.target === lb) closeLb(); });
+  lb.addEventListener('click', function(e){
+    if (e.target === lb || e.target.classList.contains('lb-stage')) closeLb();
+  });
   document.addEventListener('keydown', function(e){
     if (!lb.classList.contains('open')) return;
     if (e.key === 'Escape') closeLb();
@@ -1408,14 +355,52 @@ body.lb-open{overflow:hidden;}
     else if (e.key === 'ArrowRight') step(1);
   });
 
-  /* ---------- Header shadow on scroll ---------- */
-  var header = document.querySelector('.site-header');
-  var onScroll = function(){
-    if (window.scrollY > 12) { header.style.boxShadow = '0 10px 30px -24px rgba(0,0,0,.35)'; }
-    else { header.style.boxShadow = 'none'; }
-  };
+  /* ---------- Scroll spy ---------- */
+  var spyLinks = Array.prototype.slice.call(document.querySelectorAll('[data-spy]'));
+  var seen = {};
+  var sections = [];
+  spyLinks.forEach(function(a){
+    var id = a.getAttribute('data-spy');
+    if (seen[id]) return;
+    var el = document.getElementById(id);
+    if (el) { seen[id] = true; sections.push(el); }
+  });
+  var mbar = document.querySelector('.m-bar');
+  var lastActive = '';
+  function isMobile(){ return window.matchMedia('(max-width: 960px)').matches; }
+  function updateSpy(){
+    if (!sections.length) return;
+    var probe = window.scrollY + (isMobile() ? 130 : 90);
+    var currentId = sections[0].id;
+    for (var i = 0; i < sections.length; i++){
+      var top = sections[i].getBoundingClientRect().top + window.scrollY;
+      if (top <= probe) currentId = sections[i].id;
+    }
+    if ((window.innerHeight + window.scrollY) >= (document.documentElement.scrollHeight - 4)){
+      currentId = sections[sections.length - 1].id;
+    }
+    if (currentId === lastActive) return;
+    lastActive = currentId;
+    spyLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('data-spy') === currentId);
+    });
+    if (mbar && isMobile()){
+      var chip = mbar.querySelector('[data-spy="' + currentId + '"]');
+      if (chip){
+        var left = chip.offsetLeft - (mbar.clientWidth / 2) + (chip.offsetWidth / 2);
+        mbar.scrollTo({ left: Math.max(0, left), behavior: 'smooth' });
+      }
+    }
+  }
+  var ticking = false;
+  function onScroll(){
+    if (ticking) return;
+    ticking = true;
+    window.requestAnimationFrame(function(){ updateSpy(); ticking = false; });
+  }
   window.addEventListener('scroll', onScroll, { passive: true });
-  onScroll();
+  window.addEventListener('resize', function(){ lastActive = ''; onScroll(); });
+  updateSpy();
 })();
 </script>
 </body>
